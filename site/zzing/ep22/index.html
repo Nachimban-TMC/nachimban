@@ -1,0 +1,123 @@
+<!doctype html><html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>찡곰툰 업로드 · EP22</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-font-smoothing:antialiased}
+:root{
+  --kr:"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --paper:#F0DDC6; --ink:#2A2119; --soft:#6B5B49; --faint:#9C8B76;
+  --line:#D8C4A8; --panel:#F7EEE0; --bg:#FBF6EE;
+}
+body{font-family:var(--kr);color:var(--ink);background:var(--bg);line-height:1.6;
+  max-width:660px;margin:0 auto;padding:20px 16px 70px}
+.hd{border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:6px}
+.hd h1{font-size:23px;font-weight:800;letter-spacing:-.02em}
+.hd .sub{color:var(--faint);font-size:13px;margin-top:3px}
+h2{font-size:15px;font-weight:800;margin:28px 0 5px}
+.note{font-size:13px;color:var(--soft);margin-bottom:11px}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.grid a{display:block;position:relative;text-decoration:none}
+.grid img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--paper);
+  border:1px solid var(--line);border-radius:5px;display:block}
+.grid a.fallback{display:flex;align-items:center;justify-content:center;
+  aspect-ratio:4/5;background:var(--paper);border:1px dashed var(--line);border-radius:5px}
+.grid .fb{font-size:12px;font-weight:700;color:var(--soft);text-align:center;line-height:1.5}
+.grid .i{position:absolute;top:5px;left:5px;background:rgba(42,33,25,.85);color:#fff;
+  font-size:11px;font-weight:700;padding:2px 7px;border-radius:99px}
+.cap{background:var(--panel);border:1px solid var(--line);border-radius:8px;
+  padding:14px;font-size:14px;white-space:pre-wrap;word-break:break-word;margin-top:8px}
+button{font-family:inherit;font-size:14px;font-weight:700;border:0;border-radius:99px;
+  background:var(--ink);color:var(--bg);padding:11px 18px;margin-top:10px;cursor:pointer}
+button:active{opacity:.7}
+.tip{font-size:12px;color:var(--faint);margin-top:10px}
+.ep{margin-top:34px;padding-top:16px;border-top:1px solid var(--line)}
+.ep h3{font-size:14px;font-weight:800;margin-bottom:8px}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#141210;--panel:#1e1b18;--line:#3a332c;--ink:#EFE7DA;--soft:#B5A794;--faint:#8B7F6E}
+}
+</style></head><body>
+
+<div class="hd">
+  <h1>찡곰툰 업로드</h1>
+  <div class="sub">EP22 · 태교여행을 떠나요 (4) 오사카 편 · 20컷 (4:5)</div>
+</div>
+
+<h2>컷 이미지</h2>
+<div class="note">이미지를 <b>길게 눌러 저장</b>하거나 아래 <b>전체 한번에 저장</b> 버튼을 누르세요. 번호 순서대로 저장하면 캐러셀 순서가 맞습니다.</div>
+<div class="grid" id="grid"></div>
+<button id="all" onclick="saveAll(this)">전체 한번에 저장</button>
+
+<h2>캡션</h2>
+<div class="cap" id="cap"></div>
+<button onclick="cp(CAP,this)">캡션 복사</button>
+
+<h2>첫 댓글용 해시태그</h2>
+<div class="cap" id="tag"></div>
+<button onclick="cp(TAG,this)">해시태그 복사</button>
+
+<p class="tip">에피소드가 추가되면 이 페이지가 갱신됩니다. · <a href="../" style="color:inherit">최신 편</a> · <a href="../ep21/" style="color:inherit">EP21</a> · <a href="../ep20/" style="color:inherit">EP20</a> · <a href="../ep19/" style="color:inherit">EP19</a> · <a href="../ep18/" style="color:inherit">EP18</a> · <a href="../ep17/" style="color:inherit">EP17</a> · <a href="../ep16/" style="color:inherit">EP16</a> · <a href="../ep15/" style="color:inherit">EP15</a> · <a href="../ep14/" style="color:inherit">EP14</a> · <a href="../ep13/" style="color:inherit">EP13</a></p>
+
+<script>
+var BASE="https://d8j0ntlcm91z4.cloudfront.net/user_3GECC5TtJ9AV8a30xaCCexmEilq/";
+var CUTS=[
+ ["hf_20261121_122620_0c86885a-d8d1-4599-87e0-830b4bef5976.png", "제목"],
+ ["hf_20261121_120154_ce4b8f84-5c67-4e5f-98dc-9e0b124d2ceb.png", "가방 찾기"],
+ ["/zzing/ep22/EP22_03.png", "한큐 플랫폼"],
+ ["/zzing/ep22/EP22_04.png", "차 안에서 구매"],
+ ["hf_20261121_120153_903d34b8-58de-46a1-b16f-3c96eb84289e.png", "PRiVACE 좌석"],
+ ["/zzing/ep22/EP22_06.png", "PRiVACE 팁"],
+ ["hf_20261121_120154_014f6a2e-1e26-4033-8fb8-e8186f64f953.png", "아카짱혼포"],
+ ["hf_20261121_154933_7349336e-935f-4c18-8a2d-c99444d398df.png", "정신 차려보니"],
+ ["hf_20261121_120154_1a4fac6c-5b8e-4e9b-89d1-950077d239b0.png", "스탠다드 프로덕트"],
+ ["hf_20261122_134747_bcc34ef7-6572-4cf0-b0c3-20a41ed151d3.png", "호텔 체크인"],
+ ["/zzing/ep22/EP22_11.png", "음반가게"],
+ ["hf_20261122_140001_400a24b7-d081-4230-964c-5ab646b795b6.png", "むずかしい"],
+ ["hf_20261122_140516_eb0ec28e-2af9-4265-a104-9462f93478a1.png", "전축 청음"],
+ ["hf_20261121_120305_aaac68e0-e7bc-40bb-91f4-bc6ac3a69188.png", "CD 샀다"],
+ ["hf_20261121_120306_b1ef5c83-232f-4675-8b34-ce627b0cfdc2.png", "마루에이 저녁"],
+ ["hf_20261121_120307_011dc3b5-1376-4a5c-a9ca-bba787f82a38.png", "신세카이"],
+ ["hf_20261121_120309_dd023bdc-36c3-4b70-9058-45f0b6e1a845.png", "쿠시카츠 건배"],
+ ["hf_20261123_064601_c866d1da-b891-4615-8db8-a8e65036ce49.png", "아침 줄"],
+ ["/zzing/ep22/EP22_19.png", "편의점·도구야스지"],
+ ["hf_20261121_120305_d7980614-1bbe-4ba3-b536-aead0a353bc7.png", "태교여행 끝"]
+];
+var g=document.getElementById('grid');
+function U(f){return f.indexOf('/')>=0?f:BASE+f;}
+CUTS.forEach(function(c,i){
+  var n=String(i+1).padStart(2,'0');
+  var a=document.createElement('a');
+  a.href=U(c[0]); a.target="_blank"; a.rel="noopener";
+  a.setAttribute('download','EP22_'+n+'.png');
+  a.innerHTML='<span class="i">'+n+'</span><img src="'+U(c[0])+'" alt="'+c[1]+'" onerror="this.style.display=\'none\';this.parentNode.classList.add(\'fallback\');this.parentNode.insertAdjacentHTML(\'beforeend\',\'<span class=&quot;fb&quot;>'+c[1]+'<br>열기 →</span>\')">';
+  g.appendChild(a);
+});
+
+var CAP="태교여행 마지막 날, 교토에서 오사카로 🇯🇵\n\n✔️ 교토→오사카는 한큐 프리미엄 칸 PRiVACE로 🚃\n운임 + 500엔, 오사카 쪽에서 4번째 칸\n캐리어 두는 짐 코너까지 있어서 임산부에게 딱\n\n✔️ 아카짱혼포에서 아기용품, 스탠다드 프로덕트에서 선물 쇼핑 👶\n\n✔️ X JAPAN 음반은 못 구했지만 (시무룩)\n사장님 추천으로 타케우치 마리야 CD 득템 💿\n들을 때마다 이 여행이 생각날 것 같다\n\n✔️ 신세카이에서 쿠시카츠 🍢\n나는 나마비루, 와이프는 탄산수로 건배\n\n✔️ 마지막 아침은 마이도 오오키니 식당\n편의점 털이하고 도구야스지에서 요리도구까지 🍳\n\n또 같이 오자 슉슉아 ✈️\n태교여행 끝\n\n#임신툰 #부부툰 #태교여행 #오사카여행 #예비아빠";
+var TAG="#임신일기 #태교 #오사카 #한큐 #PRiVACE #신세카이 #쿠시카츠 #도구야스지 #곰과물개 #donyfilm #손그림웹툰 #그림일기";
+document.getElementById('cap').textContent=CAP;
+document.getElementById('tag').textContent=TAG;
+
+var EP='EP22', FILES=null;
+async function saveAll(b){
+  if(!FILES){ // 1단계: 다 받아두기 (아이폰은 공유창을 바로 띄워야 해서 미리 받는다)
+    b.disabled=true; var done=0;
+    FILES=await Promise.all(CUTS.map(function(c,i){
+      return fetch(U(c[0])).then(function(r){return r.blob();}).then(function(bl){
+        b.textContent='받는 중 '+(++done)+'/'+CUTS.length;
+        return new File([bl],EP+'_'+String(i+1).padStart(2,'0')+'.png',{type:'image/png'});});
+    }));
+    b.disabled=false;
+  }
+  if(navigator.canShare&&navigator.canShare({files:FILES})){
+    b.textContent='눌러서 사진에 저장';
+    if(b.dataset.ready){ try{await navigator.share({files:FILES});}catch(e){} }
+    b.dataset.ready=1; return;
+  }
+  // 컴퓨터: 한 장씩 연속 다운로드
+  for(var f of FILES){var a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click();await new Promise(function(r){setTimeout(r,300);});}
+  b.textContent='저장 완료 ✓';
+}
+function cp(t,b){navigator.clipboard.writeText(t).then(function(){
+  var o=b.textContent;b.textContent='복사됨 ✓';setTimeout(function(){b.textContent=o},1500);});}
+</script></body></html>
