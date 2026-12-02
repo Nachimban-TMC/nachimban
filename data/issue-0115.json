@@ -1,0 +1,515 @@
+{
+  "number": 115,
+  "date": "2026-12-02",
+  "published": [
+    {
+      "region": "de",
+      "category": "general",
+      "head": "주유소 가격 상한제, 오늘 내각 상정",
+      "desc": "정부가 오늘 주유소 가격 상한제를 내각에 올립니다. 1월부터 3월 말까지 매일 최고가를 정하고 휴게소도 포함됩니다. 리터당 14.04센트 유류세 인하는 31일 끝납니다.",
+      "interp": "상한제가 생겨도 <b>1월 기름값</b>은 오를 수 있다는 분석이 많습니다. 차를 쓰신다면 <b>연말 전 주유</b>를 고려해 보세요.",
+      "source": "t-online·Handelsblatt",
+      "read": 3,
+      "url": "https://www.t-online.de/finanzen/aktuelles/id_101556562/wie-der-spritpreisdeckel-funktionieren-soll.html",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "유류세",
+          "explain": "휘발유·경유에 붙는 에너지세"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "거위·오리 가슴살 회수, 살모넬라 우려",
+      "desc": "베르슈나이더사 가금류 제품이 살모넬라·리스테리아 우려로 회수됩니다. 리들 Deluxe 거위가슴살(유통기한 12월 10일), 페니 오리가슴살(12월 11일)이 대상입니다.",
+      "interp": "성탄 요리용으로 사 두셨다면 <b>포장의 유통기한</b>을 확인하세요. 리들·페니는 <b>영수증 없이도</b> 환불해 줍니다.",
+      "source": "Ruhr Nachrichten·nrwz",
+      "read": 2,
+      "url": "https://ruhrnachrichten.de/service/rueckruf-lidl-deluxe-gaensebrust-best-moments-penny-salmonellen-listerien-gesundheitsgefahr-w1279269-2002313651",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "리스테리아",
+          "explain": "임신부·노약자에게 특히 위험한 식중독균"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "운전면허증, 이달 중순부터 휴대폰에",
+      "desc": "연방자동차청 i-Kfz 앱에 면허증을 담는 서비스가 이달 중순 시작됩니다. 단속 때 폰으로 보여 줄 수 있고 무료입니다. 1999년 이후 발급된 독일 카드 면허가 대상입니다.",
+      "interp": "실물 면허는 <b>계속 유효</b>하고 디지털 면허는 독일 안에서만 쓰입니다. 외국인 <b>전자체류허가증</b>으로 인증되는지는 앱에서 확인하세요.",
+      "source": "ADAC·The Local",
+      "read": 2,
+      "url": "https://www.adac.de/verkehr/rund-um-den-fuehrerschein/aktuelles/digitaler-fuehrerschein/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "i-Kfz",
+          "explain": "독일 연방자동차청의 차량·면허 온라인 업무 앱"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "travel",
+      "head": "베를린–파리 직통 ICE, 13일 재개",
+      "desc": "독일철도와 프랑스철도가 13일부터 베를린–파리 직통 ICE를 하루 한 번씩 다시 운행합니다. 베를린 오전 7시 5분, 파리 오전 11시 7분 출발이며 약 8시간 걸립니다.",
+      "interp": "직통편은 <b>좌석 예약이 필수</b>입니다. 여름부터 필요했던 <b>프랑크푸르트 환승</b> 없이 연말 파리 여행이 가능해집니다.",
+      "source": "The Local·Berliner Zeitung",
+      "read": 2,
+      "url": "https://www.thelocal.de/20261130/direct-rail-service-between-berlin-and-paris-returns-from-mid-december",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "health",
+      "head": "건강보험 추가보험료, 이달 결정",
+      "desc": "공보험사들이 이달 이사회에서 내년 추가보험료율을 정합니다. 정부 산정 평균은 올해와 같은 2.9%이고 TK·바머·DAK는 인상 계획이 없다고 밝혔습니다. TK는 18일 결정합니다.",
+      "interp": "인상되면 보험사가 <b>서면으로 미리 알려야</b> 합니다. 통지를 받으면 <b>특별해지권</b>으로 다른 보험사로 옮길 수 있습니다.",
+      "source": "Apotheken Umschau·The Local",
+      "read": 2,
+      "url": "https://www.apotheken-umschau.de/gesundheitspolitik/zusatzbeitrag-2027-bleibt-bei-2-9-prozent-doch-kassen-warnen-1605019.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "추가보험료",
+          "explain": "공보험 기본 요율 위에 보험사마다 따로 붙이는 보험료"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "general",
+      "head": "김정은 국빈 방중, 시진핑과 회담",
+      "desc": "김정은 국무위원장이 1일 베이징 인민대회당에서 시진핑 주석과 정상회담을 했습니다. 집권 뒤 일곱 번째 방중이며 국빈 방문 형식은 처음입니다. 무역 확대와 국경 협력도 논의됐습니다.",
+      "interp": "이달 중순 <b>G20 미중 회담</b>을 앞둔 행보로 풀이됩니다. 북중 밀착이 한반도 정세에 미칠 영향은 <b>후속 발표</b>로 확인하세요.",
+      "source": "경향신문·연합뉴스",
+      "read": 2,
+      "url": "https://www.khan.co.kr/article/202612012147015/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "travel",
+      "head": "12월 유류할증료 2단계 내려",
+      "desc": "대한항공·아시아나의 12월 국제선 유류할증료가 27단계에서 25단계로 내렸습니다. 대한항공은 편도 5만800원~37만7800원을 붙입니다. 한국 출발 항공권 기준입니다.",
+      "interp": "<b>독일 출발 왕복표</b>는 할증료가 따로 정해지니 발권 전 확인하세요. 17일 통합 뒤 아시아나 표도 <b>대한항공 기준</b>을 따릅니다.",
+      "source": "뉴스토마토·M이코노미뉴스",
+      "read": 2,
+      "url": "https://www.newstomato.com/ReadNews.aspx?no=1320577",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "For expats",
+      "terms": [
+        {
+          "term": "유류할증료",
+          "explain": "유가에 따라 항공권 운임에 덧붙는 요금"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "policy",
+      "head": "내년 예산 825조, 오늘 처리 예정",
+      "desc": "여야가 2027년 예산을 정부안보다 4조1000억원 늘린 825조원으로 합의했습니다. 늘어난 몫은 국채 대신 미래대응기금으로 충당합니다. 오늘 저녁 본회의에서 처리될 예정입니다.",
+      "interp": "처리되면 <b>2년 연속 법정 시한</b>을 지키게 됩니다. 재외동포 관련 사업 예산은 <b>재외동포청 발표</b>로 확인하세요.",
+      "source": "세계일보·오마이뉴스",
+      "read": 2,
+      "url": "https://www.segye.com/newsView/20261202505152",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "미래대응기금",
+          "explain": "국채를 더 찍지 않고 쓰려고 새로 만드는 정부 기금"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "general",
+      "head": "유로존 물가 3.7%, 17일 금리 인상 유력",
+      "desc": "유로존 11월 물가 상승률이 3.7%로 10월 4.0%에서 내려왔습니다. 에너지가 18.1%로 둔화됐고 독일은 2.7%였습니다. 시장은 17일 유럽중앙은행의 인상을 점칩니다.",
+      "interp": "인상되면 <b>변동금리 대출</b> 이자가 오를 수 있습니다. 예금은 은행별 <b>타게스겔트 금리</b>를 비교해 보세요.",
+      "source": "Eurostat·Pollar",
+      "read": 2,
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "유로존",
+          "explain": "유로화를 공식 통화로 쓰는 EU 국가들"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "stocks",
+      "head": "닥스 0.73% 올라, 은행·원자재주 주도",
+      "desc": "독일 닥스지수가 1일 0.73% 오른 25,558.80에 마감했습니다. 유럽에선 은행·원자재주가 상승을 이끌었고 풍력업체 베스타스는 장 초반 7.6% 뛰었습니다.",
+      "interp": "몇 주 전 <b>27,000선</b>보다는 아직 낮습니다. 유로·달러로 나뉜 계좌라면 <b>환율 영향</b>도 함께 확인하세요.",
+      "source": "ad-hoc-news·Reuters",
+      "read": 2,
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-closes-0-73-prozent-higher-as-eurozone-sentiment-improves/70573336",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "닥스지수",
+          "explain": "독일 대표 기업 40곳으로 만든 주가지수"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "travel",
+      "head": "이탈리아 4일 총파업, 항공도 멈춰",
+      "desc": "이탈리아에서 4일 24시간 총파업이 열려 항공은 하루 종일 영향을 받습니다. 철도는 3일 밤 9시부터 4일 밤 9시까지, 고속도로 운영사도 3일 밤부터 파업합니다.",
+      "interp": "4일 이탈리아 항공편이 있으면 <b>항공사 결항 공지</b>를 미리 확인하세요. 3일 밤 <b>야간열차</b> 이용도 피하는 게 좋습니다.",
+      "source": "urlaubstracker·Daily Hive",
+      "read": 2,
+      "url": "https://www.urlaubstracker.de/news/generalstreik-italien-dezember-2026/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "general",
+      "head": "워런 버핏 별세, 향년 96세",
+      "desc": "워런 버핏이 1일 96세로 별세했다고 버크셔해서웨이가 장 마감 뒤 밝혔습니다. 경영은 2025년 말부터 에이블이 맡았습니다. 버크셔 B주는 시간외 거래에서 1.1% 내렸습니다.",
+      "interp": "버크셔는 이미 <b>후계 체제</b>가 갖춰져 있습니다. 주식을 보유하고 계시다면 <b>단기 등락</b>보다 회사 공지를 확인하세요.",
+      "source": "CNBC·AP",
+      "read": 2,
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "시간외 거래",
+          "explain": "정규장 마감 뒤 이어지는 주식 거래"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "stocks",
+      "head": "미 10년물 금리 5% 넘어, 9일 인상 무게",
+      "desc": "미국 10년 국채금리가 1일 제조업·구인 지표 호조로 5%를 넘었습니다. 시장은 9일 연준의 0.25%포인트 인상 확률을 90% 이상으로 봅니다. 나스닥은 1.3% 올랐습니다.",
+      "interp": "금리가 오르면 <b>성장주</b> 변동성이 커질 수 있습니다. 미국 주식 비중이 크다면 <b>9일 결정</b> 전후 흐름을 살펴보세요.",
+      "source": "AP·Babypips",
+      "read": 2,
+      "url": "https://krmg.com/2026/12/01/asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "연준",
+          "explain": "미국 중앙은행인 연방준비제도"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "immigration",
+      "head": "투자이민 수수료, 두 배 넘게 올라",
+      "desc": "미국 이민국이 11월 30일 소인분부터 EB-5 수수료를 올렸습니다. 개인 청원서(I-526)는 3,675달러에서 7,615달러가 됐습니다. 지역센터용은 7,850달러입니다.",
+      "interp": "투자이민을 준비 중이시라면 <b>새 수수료표(G-1055)</b>를 확인하세요. 옛 금액으로 내면 <b>서류가 반려</b>될 수 있습니다.",
+      "source": "Federal Register·Fragomen",
+      "read": 2,
+      "url": "https://www.federalregister.gov/documents/2026/09/30/2026-20016/us-citizenship-and-immigration-services-employment-based-immigrant-visa-fifth-preference-eb-5-fee",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "EB-5",
+          "explain": "미국에 일정 금액 이상 투자하면 영주권을 주는 이민 제도"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "visa",
+      "head": "중국 무비자, 2028년 말까지 연장",
+      "desc": "중국이 한국 등 49개국 무비자 입국을 2028년 12월 31일까지 연장했습니다. 중국 외교부가 1일 발표했고 체류는 최대 30일입니다. 올해 말 만료를 앞둔 결정입니다.",
+      "interp": "<b>30일 이내</b> 관광·출장은 비자 없이 갈 수 있습니다. 다른 국적을 가진 가족은 <b>대상국 여부</b>를 따로 확인하세요.",
+      "source": "코리아타임스·파이낸셜뉴스",
+      "read": 2,
+      "url": "https://www.koreatimes.co.kr/foreignaffairs/20261201/china-extends-visa-free-entry-for-s-korean-visitors-through-2028",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "general",
+      "head": "호르무즈 유조선 피격, 유가 5% 급등",
+      "desc": "호르무즈해협을 나서던 유조선 3척이 기뢰에 닿아 폭발했다고 이란 혁명수비대가 1일 밝혔습니다. 미국 원유는 4.87% 오른 86.41달러에 마감했습니다. 공급 불안이 커졌습니다.",
+      "interp": "걸프 지역에 계시다면 <b>공관 안전 공지</b>를 확인하세요. 유가 상승은 <b>항공 유류할증료</b>에도 반영될 수 있습니다.",
+      "source": "The National·BigGo Finance",
+      "read": 2,
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "혁명수비대",
+          "explain": "이란 최고지도자 직속의 군사 조직"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    }
+  ],
+  "held": []
+}
