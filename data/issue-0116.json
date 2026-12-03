@@ -1,0 +1,515 @@
+{
+  "number": 116,
+  "date": "2026-12-03",
+  "published": [
+    {
+      "region": "de",
+      "category": "general",
+      "head": "주유소 가격 상한제, 내각 통과",
+      "desc": "독일 내각이 2일 휘발유·경유 가격 상한제를 의결했습니다. 연방카르텔청이 매일 다음 날 최고가를 정하고, 고속도로 주유소 상한은 리터당 35센트 높습니다. 1월 시행이 목표입니다.",
+      "interp": "시행되면 <b>고속도로 주유소</b>는 상한이 더 높으니 일반 주유소를 이용하세요. 의회 통과가 남아 있어 시작일은 다시 확인하세요.",
+      "source": "ZDF·베를리너 차이퉁",
+      "read": 3,
+      "url": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundesregierung-einigung-100.html",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "연방카르텔청",
+          "explain": "독일의 시장 경쟁과 가격 담합을 감시하는 연방 기관"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "가스 공급사 333곳, 1월 요금 인상",
+      "desc": "가스 공급사 333곳이 1월 1일 요금을 올린다고 비교 사이트 페리복스가 밝혔습니다. 지역 기본공급 업체의 인상 폭은 평균 약 14%입니다. 가스 망 사용료도 3%가량 오릅니다.",
+      "interp": "인상 통지를 받았다면 <b>해지권</b>이 생겨 다른 업체로 옮길 수 있습니다. 편지 속 새 단가를 비교 사이트에서 견줘 보세요.",
+      "source": "한델스블라트·페리복스",
+      "read": 3,
+      "url": "https://www.handelsblatt.com/unternehmen/energie/heizen-333-gasanbieter-erhoehen-zum-1.-januar-tarife-wie-teuer-es-wird/100270528.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "기본공급",
+          "explain": "따로 계약하지 않으면 지역 업체가 자동으로 공급하는 기본 요금제"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "1월 전기세 0.1센트로, 18일 고비",
+      "desc": "하원이 전기세를 1월부터 1년간 킬로와트시당 2.05센트에서 0.1센트로 낮추는 법을 가결했습니다. 연방참사원은 18일 다룹니다. 망 요금은 올라 실제 요금은 업체마다 다릅니다.",
+      "interp": "전기 업체가 <b>세금 인하</b>를 요금에 반영하는지 1월 안내문을 확인하세요. 오히려 오른다면 해지 후 갈아탈 수 있습니다.",
+      "source": "아드혹뉴스·도이체 에너지엔 파트너",
+      "read": 3,
+      "url": "https://www.ad-hoc-news.de/wirtschaft/haushaltsbegleitgesetz-2027-bundestag-beschliesst-stromsteuer-auf-eu-minimum/70569030",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "연방참사원",
+          "explain": "독일 16개 주 정부 대표로 구성된 연방 입법 기관"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "labor",
+      "head": "바이에른 택배 경고파업, 7일 재협상",
+      "desc": "통합서비스노조가 1일 바이에른주 택배·물류 업계에 경고파업을 선언했습니다. 월 230유로 인상을 요구하며 다음 협상은 7일입니다. 협상이 막히면 파업을 넓힐 방침입니다.",
+      "interp": "바이에른에서 성탄 선물을 보내거나 받는다면 <b>배송 지연</b>에 대비해 일찍 부치세요. 7일 협상 결과도 확인하세요.",
+      "source": "아벤트차이퉁 뮌헨·dpa",
+      "read": 3,
+      "url": "https://www.abendzeitung-muenchen.de/bayern/warnstreik-bei-den-paketdiensten-in-bayern-ausgerechnet-in-der-vorweihnachtszeit-art-1176866",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "경고파업",
+          "explain": "본격 파업 전에 압박용으로 짧게 하는 파업"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "health",
+      "head": "췌장암 신약 다락소라십, 수입 길 열려",
+      "desc": "독일 보건부가 췌장암 신약 다락소라십의 공급 부족을 공식 선언했습니다. 다른 치료법이 없는 전이성 환자는 수입을 신청할 수 있습니다. 비용은 한 달 3만5천유로가 넘습니다.",
+      "interp": "가족이 해당된다면 주치의와 <b>보험사 사전 승인</b>을 함께 알아보세요. 보험 적용은 자동이 아니고 몇 주 걸릴 수 있습니다.",
+      "source": "독일약사신문·베를린 소비자보호포럼",
+      "read": 3,
+      "url": "https://www.deutsche-apotheker-zeitung.de/news/artikel/2026/11/26/daraxonrasib-versorgungsmangel-bereits-vor-markteinfuehrung",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "다락소라십",
+          "explain": "RAS 유전자 변이를 겨냥한 먹는 표적 항암제"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "general",
+      "head": "재외공관 주민센터처럼, 재외투표 개선",
+      "desc": "이재명 대통령이 2일 재외공관장 153명과의 업무보고에서 공관이 주민센터처럼 문턱을 낮춰야 한다고 밝혔습니다. 등록·투표에 두 번 가야 하는 재외선거 불편도 고치라고 했습니다.",
+      "interp": "<b>우편투표</b> 도입은 아직 법 개정 전입니다. 공관 민원에서 불편을 겪었다면 공관이나 재외동포청에 의견을 남겨 두세요.",
+      "source": "이투데이·데일리안",
+      "read": 3,
+      "url": "https://www.etoday.co.kr/news/view/2649845",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "tax",
+      "head": "비거주 1주택 종부세 공제 12억 유지",
+      "desc": "국회가 2일 종부세법 개정안을 통과시켰습니다. 1주택 공제가 실거주자는 14억원으로 오르고 비거주자는 12억원에 머뭅니다. 공시가 14억원 이하면 비거주자도 종부세가 없습니다.",
+      "interp": "해외에 살며 한국 집을 가진 분은 <b>공시가격</b>이 14억원을 넘는지 확인하세요. 넘으면 실거주자보다 세금이 늘 수 있습니다.",
+      "source": "파이낸셜뉴스·연합뉴스",
+      "read": 3,
+      "url": "https://www.fnnews.com/news/202612022137260119",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "For expats",
+      "terms": [
+        {
+          "term": "종부세",
+          "explain": "일정 가격이 넘는 주택·토지 보유자에게 매년 매기는 국세"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "tax",
+      "head": "집 팔 때 공제, 보유 대신 거주 기준",
+      "desc": "양도세 장기보유특별공제가 거주 기간 중심으로 바뀝니다. 2028년엔 보유 공제가 줄고 2029년부터 1주택 보유 공제가 없어집니다. 거주 기간에 따라 16~80%를 공제합니다.",
+      "interp": "한국 집에 살지 않고 보유만 한 <b>해외 거주자</b>는 공제가 크게 줄 수 있습니다. 매도 시기를 세무사와 미리 따져 보세요.",
+      "source": "뉴스1·도시정비뉴스",
+      "read": 3,
+      "url": "https://www.news1.kr/politics/assembly/6374017",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "장기보유특별공제",
+          "explain": "집을 오래 가진 만큼 양도차익 일부를 빼 주는 제도"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "crypto",
+      "head": "코인 과세, 2029년으로 또 미뤄져",
+      "desc": "국회가 2일 가상자산 소득 과세를 2027년에서 2029년으로 2년 미루는 소득세법 개정안을 통과시켰습니다. 네 번째 연기입니다. 기본공제 250만원과 세율 22%는 그대로입니다.",
+      "interp": "한국 거래소에서 코인을 사고판 차익은 <b>2028년까지</b> 과세되지 않습니다. 거주국 세금 신고 의무는 별개이니 따로 확인하세요.",
+      "source": "YTN·뉴스1",
+      "read": 3,
+      "url": "https://www.ytn.co.kr/_ln/0101_202612022202306409",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "general",
+      "head": "키프로스, 솅겐 준비 완료 판정",
+      "desc": "유럽연합 집행위원회가 1일 키프로스가 솅겐 지역에 완전히 들어갈 준비가 됐다고 결론 내렸습니다. 국경 검사를 없애려면 이사회의 만장일치 결정이 남아 있습니다. 시행일은 미정입니다.",
+      "interp": "당분간 키프로스를 오갈 때는 <b>여권 검사</b>가 그대로입니다. 이사회 결정과 국경 검사 폐지 날짜 발표를 확인하세요.",
+      "source": "유럽연합 집행위원회·유로뉴스",
+      "read": 3,
+      "url": "https://home-affairs.ec.europa.eu/news/commission-concludes-cyprus-ready-fully-integrate-schengen-area-2026-12-01_en",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "솅겐 지역",
+          "explain": "회원국 사이를 국경 검사 없이 오가는 유럽 내 지역"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "invest",
+      "head": "미국 철강관세 50%, EU 합의 흔들",
+      "desc": "미국이 철강 함유 제품에 최대 50% 관세를 매겨 EU·미국 무역합의가 흔들립니다. 합의상 미국은 연말까지 15% 상한에 맞춰야 하며, 못 하면 EU가 양보를 멈출 수 있습니다.",
+      "interp": "유럽 <b>철강·자동차주</b>를 가졌다면 연말 협상 결과에 따라 주가가 흔들릴 수 있습니다. 한 업종에 몰렸는지 점검하세요.",
+      "source": "유럽연합 집행위원회·유로뉴스",
+      "read": 3,
+      "url": "https://commission.europa.eu/topics/trade/eu-us-trade-deal_en",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "general",
+      "head": "셧다운 시한 11일, 3월까지 연장 논의",
+      "desc": "미국 연방정부 예산이 11일 밤 바닥나 셧다운 위기입니다. 의회는 내년 2~3월까지 임시 연장하는 안을 논의하지만 표결 일정은 아직 없습니다. 국방 예산 등이 쟁점입니다.",
+      "interp": "셧다운이 나면 <b>연방 기관</b> 일부 업무가 멈출 수 있습니다. 급한 연방 민원은 11일 전에 처리해 두세요.",
+      "source": "더힐·WJLA",
+      "read": 3,
+      "url": "https://thehill.com/homenews/senate/6241266-congress-december-funding-deadline/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "셧다운",
+          "explain": "예산이 없어 연방정부 업무 일부가 멈추는 상태"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "life",
+      "head": "한국·유럽행 소포, 9일까지 부치세요",
+      "desc": "우정청은 성탄 전 도착을 위해 아시아·유럽행 국제 소포를 9일까지 보내라고 권했습니다. 국제 특급인 익스프레스는 16일이 권장 마감입니다. 늦으면 연말 뒤 도착할 수 있습니다.",
+      "interp": "한국 가족에게 선물을 보낸다면 <b>세관 신고서</b>를 미리 써 두고, 배송 추적이 되는 서비스를 고르세요.",
+      "source": "미국 우정청·폭스9",
+      "read": 3,
+      "url": "https://www.usps.com/holiday/holiday-shipping-dates.htm",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "stocks",
+      "head": "다우 7일 연속 상승, 나스닥은 하락",
+      "desc": "2일 다우지수는 0.63% 올라 7거래일 연속 상승했습니다. 반면 엔비디아가 3% 떨어지며 나스닥은 0.45% 내렸습니다. 기술주에서 헬스케어·유틸리티로 돈이 옮겨 갔습니다.",
+      "interp": "이런 <b>업종 이동</b> 때는 기술주 비중이 지나치지 않은지 점검하세요. 9일 연준 금리 결정 전후 변동에도 유의하세요.",
+      "source": "시애틀타임스·AP",
+      "read": 3,
+      "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-wednesday-12-2-2026/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "유틸리티",
+          "explain": "전기·가스·수도 같은 공공 서비스 기업 업종"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "general",
+      "head": "엘살바도르·멕시코 일부 경보 하향",
+      "desc": "외교부가 2일 엘살바도르 전역과 멕시코 과나후아토주의 특별여행주의보를 해제하고 2단계 여행자제로 낮췄습니다. 네팔 바그마티주와 우간다·쿠바 등 10곳은 연장했습니다.",
+      "interp": "2단계도 <b>신변 안전</b>에 특히 유의해야 하는 단계입니다. 떠나기 전 해외안전여행 누리집에서 지역별 단계를 확인하세요.",
+      "source": "뉴시스·뉴스1",
+      "read": 3,
+      "url": "https://www.newsis.com/view/NISX20261202_0003893144",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "특별여행주의보",
+          "explain": "단기 위험 때 내리는 2단계와 3단계 사이 수준의 여행경보"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "travel",
+      "head": "카자흐스탄 전자여행허가, 1월 공항 확대",
+      "desc": "카자흐스탄이 1월 1일부터 알마티·아스타나 공항에서 전자여행허가 QazETA를 적용합니다. 의무화는 7월 1일부터이며 그전엔 입국 거부가 없습니다. 한국인 무비자는 유지됩니다.",
+      "interp": "허가는 <b>무료</b>이며 입국 72시간 전까지 온라인 신청을 권합니다. 1월 이후 갈 계획이라면 미리 받아 두는 편이 안전합니다.",
+      "source": "카자흐스탄 외교부·스카이스캐너",
+      "read": 3,
+      "url": "https://www.gov.kz/memleket/entities/mfa-london/press/news/details/1146333?lang=en",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "QazETA",
+          "explain": "카자흐스탄의 무료 온라인 전자여행허가"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    }
+  ],
+  "held": []
+}
