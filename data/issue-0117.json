@@ -1,0 +1,500 @@
+{
+  "number": 117,
+  "date": "2026-12-04",
+  "published": [
+    {
+      "region": "de",
+      "category": "general",
+      "head": "키이우 독일대사관 옆 러시아 드론",
+      "desc": "러시아 드론이 키이우 독일대사관 바로 옆에 떨어졌다고 독일 언론이 전했습니다. 피스토리우스 국방장관은 러시아어로 푸틴에게 경고했습니다. 그는 확전 위험이 크다고 했습니다.",
+      "interp": "우크라이나는 우리 정부가 정한 <b>여행금지</b> 지역이라 방문은 피하세요. 독일 정부의 대러 대응 발표도 이어질 수 있어 지켜보세요.",
+      "source": "news.de",
+      "read": 2,
+      "url": "https://www.news.de/politik/860240758/boris-pistorius-rechnet-mit-wladimir-putin-ab-pistorius-warnt-putin-nach-drohnenexplosion-nahe-deutscher-botschaft/1/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "피스토리우스",
+          "explain": "독일 연방 국방장관(사회민주당 소속)"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "health",
+      "head": "크납샤프트 보험료 인하, TK는 동결안",
+      "desc": "크납샤프트가 내년 추가보험료를 4.3%에서 3.5%로 내리기로 했습니다(승인 전). TK는 2.69% 동결안을 18일 확정합니다. 1월부터 인상 시 개별 통지가 의무입니다.",
+      "interp": "내 보험사 <b>추가보험료</b>가 오르면 통지 뒤 다른 보험사로 바꿀 수 있습니다. 이달 중순 이후 우편과 앱 공지를 꼭 확인하세요.",
+      "source": "krankenkasse-guenstiger.de",
+      "read": 3,
+      "url": "https://www.krankenkasse-guenstiger.de/krankenkassen-erhoehung-2027.html",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "추가보험료",
+          "explain": "공보험사가 기본 보험료율에 더해 각자 정하는 보험료율"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "health",
+      "head": "1월부터 동종요법 약, 보험 지원 끝",
+      "desc": "공보험의 동종요법·인지학 약 지원이 12월 31일로 완전히 끝납니다. 기본 보장은 7월에 이미 빠졌고, 보험사별 추가 지원도 1월부터 금지됩니다. 식물성 약은 해당 없습니다.",
+      "interp": "글로불리 같은 <b>동종요법 약</b>을 보험으로 받아 왔다면 연내 처방분을 챙기세요. 1월부터 본인 부담인지 보험사에 확인하세요.",
+      "source": "heilpraxisnet",
+      "read": 3,
+      "url": "https://heilpraxisnet.de/naturheilpraxis/homoeopathie-aus-2027-diese-zuschuesse-zahlen-die-krankenkassen-weiter-20261103610262/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "동종요법",
+          "explain": "증상을 일으키는 물질을 극도로 묽게 희석해 쓰는 대체요법"
+        },
+        {
+          "term": "인지학 약",
+          "explain": "슈타이너의 인지학 사상에 바탕을 둔 대체의학 약품"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "훈제 거위·오리 가슴살, 전 제품 회수",
+      "desc": "베르슈나이더 훈제 거위·오리 가슴살 회수가 모든 유통기한과 로트로 넓어졌습니다. 리들 델럭스 거위 가슴살에서도 살모넬라·리스테리아가 나왔습니다. 노르마·페니 판매분도 포함됩니다.",
+      "interp": "성탄 요리용으로 사 둔 <b>훈제 가금류</b>가 있다면 상표와 유통기한을 확인하세요. 해당 제품은 먹지 말고 매장에 반품하세요.",
+      "source": "inFranken",
+      "read": 2,
+      "url": "https://www.infranken.de/ratgeber/verbraucher/gefluegel-rueckrufe-lidl-edeka-norma-salmonellen-listerien-entebrust-gaensebrust-art-6414227",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "리스테리아",
+          "explain": "임신부와 노약자에게 특히 위험한 식중독균"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "general",
+      "head": "원·달러 2년 2개월 만에 1310원대",
+      "desc": "원·달러 환율이 4일 장중 1316원까지 내려 이틀째 연저점을 경신했습니다. 2024년 10월 뒤 최저입니다. 원·엔 환율도 100엔당 820원 안팎으로 19년여 만의 바닥입니다.",
+      "interp": "달러를 한국으로 보낼 때는 받는 원화가 줄어듭니다. 반대로 원화를 바꿔 올 때는 유리하니 <b>송금 시점</b>을 은행별로 비교하세요.",
+      "source": "이데일리",
+      "read": 2,
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03926166645674912",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "연저점",
+          "explain": "그해 들어 기록한 가장 낮은 수치"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "visa",
+      "head": "2002년생, 1월 15일까지 국외여행허가",
+      "desc": "2002년생 병역의무자는 1월 1일부터 해외 체류·출국 때 국외여행허가가 필요합니다. 이미 해외에 있다면 1월 15일까지 받아야 합니다. 재외공관·병무청 누리집에서 신청합니다.",
+      "interp": "허가 없이 머물면 <b>병역법 위반</b>으로 고발될 수 있습니다. 영주권자 등 국외이주자는 조건이 달라 관할 공관에 확인하세요.",
+      "source": "외교부·병무청",
+      "read": 3,
+      "url": "https://www.mofa.go.kr/mm-ko/brd/m_2091/view.do?seq=1346430",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "For expats",
+      "terms": [
+        {
+          "term": "국외여행허가",
+          "explain": "25세 이상 병역 미필자가 해외에 머물 때 받아야 하는 병무청 허가"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "policy",
+      "head": "재외동포청 내년 예산 1542억, 37%↑",
+      "desc": "재외동포청 내년 예산이 1542억 원으로 확정됐습니다. 올해보다 36.8% 늘어 개청 뒤 최대 증액입니다. 한글학교 지원은 255억 원으로 늘고 통합플랫폼에 34억 원이 쓰입니다.",
+      "interp": "<b>한글학교</b>를 운영하거나 자녀를 보내는 가정은 내년 지원 공모를 눈여겨보세요. 동포단체 지원도 늘어 공관 공지를 확인하세요.",
+      "source": "재외동포신문",
+      "read": 2,
+      "url": "https://www.dongponews.net/news/articleView.html?idxno=62080",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "general",
+      "head": "태권도, 북한 단독 유네스코 등재",
+      "desc": "유네스코 무형유산위원회가 3일 태권도를 북한 명칭으로 단독 등재했습니다. 남북 공동 등재는 무산됐습니다. 한국 태권도를 더하는 확장 등재는 북한 동의가 필요해 쉽지 않습니다.",
+      "interp": "해외 도장이나 한인회에서 <b>종주국</b> 논란이 나올 수 있습니다. 정부는 한국 태권도의 별도 등재 방안을 검토하고 있습니다.",
+      "source": "서울경제",
+      "read": 2,
+      "url": "https://www.sedaily.com/article/20122459",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "확장 등재",
+          "explain": "이미 등재된 유산에 다른 나라가 함께 이름을 올리는 방식"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "travel",
+      "head": "17일부터 아시아나편, 대한항공 편명",
+      "desc": "12월 17일 출발편부터 아시아나 항공편은 대한항공 편명으로 바뀌어 대한항공이 운항합니다. 공동운항편 예약 정보는 7~9일에 옮겨집니다. 프랑크푸르트·런던 노선 기재도 바뀝니다.",
+      "interp": "연말 <b>귀국편</b>을 아시아나로 예약했다면 앱에서 새 편명과 좌석을 확인하세요. 이관 기간에는 예약 변경이 제한될 수 있습니다.",
+      "source": "대한항공",
+      "read": 2,
+      "url": "https://www.koreanair.com/contents/footer/customer-support/notice/2026/2609-rservation-information",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "공동운항편",
+          "explain": "한 항공사가 운항하고 다른 항공사도 자기 편명으로 파는 항공편"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "general",
+      "head": "벨기에 관제사, 9일부터 파업 예고",
+      "desc": "벨기에 관제사 노조가 12월 9일~1월 9일 사이 파업할 수 있다고 통보했습니다. 날짜는 아직 미정입니다. 지난달 23일 파업 때는 브뤼셀공항에서 404편이 뜨지 못했습니다.",
+      "interp": "브뤼셀·샤를루아 공항을 이용한다면 <b>항공사 알림</b>을 켜 두세요. 노조는 20일 전 행동을 목표로 해 이달 중순이 고비입니다.",
+      "source": "Aerocorner",
+      "read": 2,
+      "url": "https://aerocorner.com/news/belgian-atc-strike-notice-december-9-skeyes/",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "관제사",
+          "explain": "항공기 이착륙과 비행 경로를 지시하는 항공교통 관제 요원"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "stocks",
+      "head": "양자 보안 경고에 유럽 금융주 약세",
+      "desc": "미국 국가안보국이 양자컴퓨터에 대비한 암호 전환을 촉구하자 3일 도이체뵈르제 주가가 4%대 떨어졌습니다. 비트코인은 2년여 만의 최저로 밀렸고 보안 관련주는 올랐습니다.",
+      "interp": "당국은 당장 광범위한 위협은 없다고 설명했습니다. <b>가상자산</b> 비중이 큰 투자자는 변동성에 대비해 보유 비중을 점검하세요.",
+      "source": "finanzen.net",
+      "read": 3,
+      "url": "https://www.finanzen.net/nachricht/aktien/risikoaversion-aktien-von-deutsche-bank-deutsche-boerse-co-fallen-bitcoin-crash-schuert-cybersecurity-sorgen-16100677",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "도이체뵈르제",
+          "explain": "프랑크푸르트 증권거래소를 운영하는 독일 기업"
+        },
+        {
+          "term": "국가안보국",
+          "explain": "통신 감청과 암호 보안을 맡는 미국 정보기관"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "general",
+      "head": "젠슨 황, 칩 중국 밀반입 첫 인정",
+      "desc": "젠슨 황 엔비디아 최고경영자가 3일 상원 청문회에서 자사 칩이 든 컴퓨터가 중국에 밀반입된다고 인정했습니다. 그간 부인해 온 입장을 처음 바꿨습니다. 의원들 추궁이 이어졌습니다.",
+      "interp": "<b>엔비디아</b>를 보유했다면 수출 규제 관련 후속 조치를 지켜보세요. 반도체 상장지수펀드도 비중을 함께 점검하세요.",
+      "source": "NPR",
+      "read": 2,
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "health",
+      "head": "비자 소지자, 1월부터 보험 보조금 끝",
+      "desc": "1월 1일부터 오바마케어 보험료 보조금은 영주권자 등만 받을 수 있습니다. 취업·학생 비자 소지자는 빠집니다. 1월 1일부터 보장받으려면 12월 15일까지 가입해야 합니다.",
+      "interp": "H-1B·F-1 등 <b>비자 신분</b>이라면 보조금 없는 보험료를 미리 확인하세요. 회사나 학교 보험이 더 저렴한지도 비교하세요.",
+      "source": "KFF",
+      "read": 3,
+      "url": "https://www.kff.org/affordable-care-act/9-things-to-watch-for-the-2027-aca-open-enrollment-period/",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "오바마케어",
+          "explain": "미국 건강보험개혁법에 따른 개인 건강보험 장터"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "stocks",
+      "head": "오늘 미국 고용지표, 연준 앞 변수",
+      "desc": "미국 11월 고용보고서가 4일 발표됩니다. 시장은 비농업 일자리가 약 9만 개 늘었을 것으로 봅니다. 연준은 8~9일 회의를 여는데, 금리 인상 가능성이 거론되고 있습니다.",
+      "interp": "고용이 예상보다 강하면 <b>금리 인상</b> 기대가 커질 수 있습니다. 미국 주식 보유자는 발표 뒤 환율 움직임도 함께 보세요.",
+      "source": "블룸버그",
+      "read": 2,
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/steady-jobs-to-keep-fed-focused-on-inflation",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "비농업 일자리",
+          "explain": "농업 부문을 뺀 미국 전체 일자리 증감 수치"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "general",
+      "head": "호주 학생비자, 현지 신청 4천 달러",
+      "desc": "호주 안에서 학생비자를 신청하면 11월 28일부터 1500호주달러가 더 붙습니다. 기본료를 합치면 4000호주달러입니다. 졸업생 비자 현지 신청비도 7250호주달러로 올랐습니다.",
+      "interp": "호주에서 비자를 <b>연장</b>할 유학생 자녀가 있다면 비용을 미리 확인하세요. 가족 동반 신청은 1인당 부과될 수 있어 이민부 안내를 보세요.",
+      "source": "IDP",
+      "read": 2,
+      "url": "https://www.idp.com/australia/study-to-migrate/australian-visa-fee-increases/",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "졸업생 비자",
+          "explain": "호주 대학 졸업 뒤 현지에서 일할 수 있게 하는 임시 비자"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    }
+  ],
+  "held": []
+}
