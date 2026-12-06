@@ -1,0 +1,306 @@
+{
+  "number": 119,
+  "date": "2026-12-06",
+  "published": [
+    {
+      "region": "de",
+      "category": "general",
+      "head": "홍역 접종 면제 소견서, 사유 꼭 써야",
+      "desc": "연방행정법원이 3일 홍역 접종 면제 소견서엔 접종이 안 되는 구체적 사유가 있어야 한다고 판결했습니다. 사유 없는 소견서는 무효입니다. 부모의 증명 의무도 정당하다고 봤습니다.",
+      "interp": "자녀가 학교에 다닌다면 <b>예방접종 수첩</b>의 홍역 기록을 확인하세요. 접종이 어렵다면 의사에게 <b>구체적 사유</b>를 적은 소견서를 받으세요.",
+      "source": "연방행정법원",
+      "read": 3,
+      "url": "https://www.bverwg.de/pm/2026/93",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "연방행정법원",
+          "explain": "행정 소송을 최종 판단하는 독일 최고 법원"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "travel",
+      "head": "플릭스트레인 표, 내일부터 DB 앱 판매",
+      "desc": "독일철도가 7일부터 bahn.de와 DB 내비게이터 앱에서 플릭스트레인 표를 팝니다. 13일 이후 출발편이 대상이고 값은 같습니다. 두 회사 열차를 이어 타면 표가 2장 나옵니다.",
+      "interp": "한 앱에서 가격을 비교할 수 있어 연말 여행 예매가 편해집니다. 다만 <b>지연 보상·환불</b>은 표마다 따로 처리될 수 있으니 예매 전에 확인하세요.",
+      "source": "독일철도",
+      "read": 2,
+      "url": "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/deutsche-bahn-und-flixtrain-schliessen-vertriebsvereinbarung-14098862",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "DB 내비게이터",
+          "explain": "독일철도의 공식 예매·운행정보 앱"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "travel",
+      "head": "끊긴 도이칠란트티켓, 31일까지 복구",
+      "desc": "동의 기한을 놓쳐 31일 끝나는 도이칠란트티켓 구독도 31일까지 웹이나 앱에서 되살릴 수 있습니다. DB·S반에서 산 구독이 대상입니다. 1월부터 요금은 66.80유로입니다.",
+      "interp": "DB 앱에서 <b>구독 상태</b>를 오늘 확인하세요. 해지된 채 1월을 맞으면 정기권이 없으니 <b>31일 전에</b> 재활성화하세요.",
+      "source": "아이엠엑스팻·인프랑켄",
+      "read": 2,
+      "url": "https://www.iamexpat.de/expat-info/germany-news/december-2026-9-changes-affecting-expats-germany",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "general",
+      "head": "코인 해외 이전, 3일부터 등록업체만",
+      "desc": "개정 외국환거래법이 3일 시행돼 등록한 26개 사업자만 해외 거래소·개인지갑과 코인을 주고받습니다. 이전 내역은 한국은행에 보고됩니다. 국세청에도 사람별·건별로 매달 통보됩니다.",
+      "interp": "한국 거래소의 코인을 <b>해외로 옮길</b> 계획이면 거래소 등록 여부부터 확인하세요. 옮긴 내역은 <b>세무 자료</b>로 남으니 기록을 보관하세요.",
+      "source": "아이뉴스24·재정경제부",
+      "read": 3,
+      "url": "https://www.inews24.com/view/2033417",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "For expats",
+      "terms": [
+        {
+          "term": "외국환거래법",
+          "explain": "외화 송금·환전 등 국경 간 돈거래를 다루는 법"
+        },
+        {
+          "term": "개인지갑",
+          "explain": "거래소가 아닌 이용자가 직접 관리하는 가상자산 지갑"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "general",
+      "head": "EU 내년 난민 분담 합의, 폴란드 면제",
+      "desc": "EU 내무장관들이 3일 2027년 이민·망명 협약의 연대 분담 방식에 합의했습니다. 폴란드·오스트리아 등 5개국은 면제, 15개국은 분담합니다. 15일 공식 채택합니다.",
+      "interp": "한인의 체류 자격에는 <b>직접 영향이 없습니다</b>. 다만 각국 이민 정책이 엄격해지는 흐름이니 체류허가 <b>갱신 서류</b>는 미리 챙기세요.",
+      "source": "유로뉴스",
+      "read": 3,
+      "url": "https://www.euronews.com/2026/12/04/poland-spared-from-taking-in-migrants-under-eu-migration-pact-for-second-year",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "연대 분담",
+          "explain": "난민을 받거나 돈을 내 회원국끼리 부담을 나누는 EU 제도"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "travel",
+      "head": "오스트리아 고속도로 통행권, 디지털만",
+      "desc": "오스트리아가 1일 스티커형 통행권 판매를 끝냈습니다. 2027년 연간권은 디지털로만 팔며 31일까지 106.80유로, 1월부터 108.90유로입니다. 스티커는 1월까지 유효합니다.",
+      "interp": "연말 스키 여행으로 차를 몰고 간다면 <b>공식 판매처</b>에서 번호판으로 사세요. 연간권은 <b>31일 전에</b> 사야 2.10유로를 아낍니다.",
+      "source": "오스트리아 정부 포털·슈투트가르터 차이퉁",
+      "read": 2,
+      "url": "https://www.oesterreich.gv.at/de/themen/mobilitaet/kfz/10/Vignette-und-Maut/Vignette-fuer-Fahrzeuge-bis-3,5-t",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "stocks",
+      "head": "미국 AI주 피해 유럽 주식으로",
+      "desc": "유럽 스톡스600 지수는 4일 미국 AI주 급락에도 656.50으로 보합 마감했습니다. 2주 상승폭은 약 5%로 4월 이후 최대입니다. 씨티는 유럽 기술주를 비중확대로 올렸습니다.",
+      "interp": "유럽 주식·ETF를 가진 분은 <b>미국 기술주 비중</b>과 함께 위험을 점검하세요. 증권사 전망은 참고일 뿐이니 <b>분산 투자</b>를 지키세요.",
+      "source": "로이터",
+      "read": 2,
+      "url": "https://www.brecorder.com/news/40452178/european-stocks-log-second-straight-weekly-gain-on-ai-rotation",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "스톡스600",
+          "explain": "유럽 17개국 상장사 600곳으로 만든 대표 주가지수"
+        },
+        {
+          "term": "비중확대",
+          "explain": "투자 비중을 평소보다 늘리라는 증권사 의견"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "general",
+      "head": "AI주 급락, 엔비디아 7.8% 하락",
+      "desc": "4일 나스닥이 2.4%, S&P500이 1.5% 내렸습니다. 엔비디아는 7.8%, 반도체지수는 6.4% 급락했습니다. 오픈AI 매출 부진 보도로 AI 수익성 의문이 커졌습니다.",
+      "interp": "미국 기술주 비중이 큰 분은 <b>한 업종 쏠림</b>을 점검하세요. 9일 연준 금리 결정을 앞두고 <b>변동성</b>이 커질 수 있습니다.",
+      "source": "AP·스윙폴리오",
+      "read": 2,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "반도체지수",
+          "explain": "미국 필라델피아 증시의 주요 반도체 기업 30곳 주가지수"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "immigration",
+      "head": "종교 종사자 영주권, 10일 자정 마감",
+      "desc": "안수받지 않은 종교 종사자 취업이민(EB-4)은 의회 연장이 없으면 11일 중단됩니다. 10일 자정 뒤로는 비자 발급과 신분조정 승인이 멈춥니다. 안수받은 목회자는 해당 없습니다.",
+      "interp": "교회 사역자로 영주권을 진행 중이면 <b>우선일자와 진행 단계</b>를 이민 변호사와 바로 확인하세요. 받은 비자로는 <b>10일 자정 전</b>에 입국해야 합니다.",
+      "source": "라디오코리아",
+      "read": 3,
+      "url": "https://www.radiokorea.com/news/article.php?uid=511300",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "EB-4",
+          "explain": "종교 종사자 등 특수 이민자를 위한 취업이민 4순위"
+        },
+        {
+          "term": "신분조정",
+          "explain": "미국 안에서 영주권자로 신분을 바꾸는 절차"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    }
+  ],
+  "held": []
+}
