@@ -1,0 +1,410 @@
+{
+  "number": 122,
+  "date": "2026-12-10",
+  "published": [
+    {
+      "region": "de",
+      "category": "general",
+      "head": "작센안할트, 첫 AfD 주총리 선출",
+      "desc": "8일 작센안할트 주의회가 2차 투표에서 AfD 울리히 지크문트를 주총리로 뽑았습니다. 83표 중 44표를 얻었고, AfD가 주정부를 이끄는 것은 처음입니다. 소수정부로 운영됩니다.",
+      "interp": "전국 곳곳에서 <b>항의 시위</b>가 이어지고 있습니다. 작센안할트에 사는 분은 체류·행정 절차에 변화가 있는지 주정부 발표를 지켜보세요.",
+      "source": "ZDF·t-online",
+      "read": 3,
+      "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "AfD",
+          "explain": "극우 성향으로 분류되는 독일 정당 '독일을 위한 대안'"
+        },
+        {
+          "term": "소수정부",
+          "explain": "의회 과반 의석 없이 꾸린 정부"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "고아시아, 새우·피시볼 등 3종 회수",
+      "desc": "아시아 식품점 고아시아가 9일 냉동 피시볼 믹스, 새우 '키디 슈림프'(375g), 중국식 돼지고기 소시지(250g)를 회수했습니다. 앞의 두 제품은 미승인 식품이라는 이유입니다.",
+      "interp": "냉동실에 해당 제품이 있으면 먹지 말고 <b>고아시아 매장</b>에 가져가 반품하세요. 로트 번호가 공개되지 않아 제품명으로 확인해야 합니다.",
+      "source": "produktwarnung.eu·Heidelberg24",
+      "read": 2,
+      "url": "https://www.produktwarnung.eu/2026/12/09/rueckruf-go-asia-ruft-verschiedene-lebensmittel-zurueck/39696",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "health",
+      "head": "dm 온라인 약국, 1심 승소",
+      "desc": "카를스루에 지방법원이 9일 드럭스토어 dm의 온라인 약국 'dm-med'를 막아 달라는 소송을 기각했습니다. 약국 상품과 장바구니가 분리돼 있다는 판단입니다. 항소는 가능합니다.",
+      "interp": "당분간 dm 앱·웹에서 <b>약국 판매 의약품</b>을 계속 주문할 수 있습니다. 판결이 확정되지 않았으니 서비스 공지를 가끔 확인하세요.",
+      "source": "t-online·ZDF",
+      "read": 2,
+      "url": "https://www.zdfheute.de/politik/deutschland/dm-med-online-apotheke-gericht-rechtsstreit-100.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "policy",
+      "head": "관청 3개월 무응답 땐 허가 간주",
+      "desc": "연방 내각이 9일 행정절차법 개정안을 의결했습니다. 서류를 다 갖춘 신청에 관청이 3개월 안에 답하지 않으면 허가된 것으로 봅니다. 연방의회 통과 절차가 남아 있습니다.",
+      "interp": "체류허가 등 <b>외국인청 업무</b>에도 적용되는지는 아직 확인되지 않았습니다. 시행되면 서류 제출일과 완비 통보 날짜를 꼭 기록해 두세요.",
+      "source": "독일 내무부·Handelsblatt",
+      "read": 2,
+      "url": "https://www.bmi.bund.de/SharedDocs/kurzmeldungen/DE/2026/12/vwvfg.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "행정절차법",
+          "explain": "관청이 신청을 처리하는 절차를 정한 연방 법률"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "general",
+      "head": "철도 파업 막판 타결, 정상 운행",
+      "desc": "코레일과 철도노조가 9일 밤 임단협에 잠정 합의해 10일 예고됐던 총파업이 유보됐습니다. KTX와 수도권 전철 등 모든 열차가 정상 운행됩니다. 조합원 찬반투표가 남았습니다.",
+      "interp": "연말 한국 방문 때 <b>열차 예매</b>는 그대로 쓰시면 됩니다. 찬반투표에서 부결되면 다시 교섭하므로 출발 전 코레일 앱으로 운행을 확인하세요.",
+      "source": "뉴스1·서울경제",
+      "read": 2,
+      "url": "https://www.news1.kr/realestate/general/6381823",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "For expats",
+      "terms": [
+        {
+          "term": "임단협",
+          "explain": "임금협약과 단체협약을 함께 맺는 노사 협상"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "visa",
+      "head": "외국 국적 가족, K-ETA 면제 1년 더",
+      "desc": "법무부가 미국·캐나다 등 면제 대상국 여권 소지자의 K-ETA 한시 면제를 2027년 12월 31일까지 연장했습니다. 원래는 올해 말 끝날 예정이었습니다. 한국 도착일 기준입니다.",
+      "interp": "외국 국적 배우자·자녀가 내년에 한국에 가도 <b>K-ETA 없이</b> 입국할 수 있습니다. 대상국인지는 K-ETA 공식 누리집에서 먼저 확인하세요.",
+      "source": "외교부·뉴스코리아",
+      "read": 2,
+      "url": "https://overseas.mofa.go.kr/jp-ko/brd/m_1151/view.do?seq=1332435",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "K-ETA",
+          "explain": "무비자로 오는 외국인이 출발 전 받는 한국 전자여행허가"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "general",
+      "head": "EU 22차 대러 제재안, 은행 60여 곳",
+      "desc": "EU 집행위원회가 22차 대러시아 제재안을 내놨습니다. 러시아 은행·금융기관 60여 곳 거래 금지와 항구·정유시설 제재가 담겼습니다. 27개국 만장일치가 있어야 시행됩니다.",
+      "interp": "러시아·벨라루스와 <b>송금·거래</b>를 하는 분은 거래 은행이 명단에 오르는지 확인하세요. 확정 전이라 최종안 발표를 지켜보는 게 좋습니다.",
+      "source": "로이터·Payment Expert",
+      "read": 2,
+      "url": "https://www.yahoo.com/news/articles/factbox-key-measures-european-commissions-174404148.html",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "crypto",
+      "head": "쿠코인 EU법인 영업정지, 출금 확인",
+      "desc": "오스트리아 금융시장감독청이 가상자산 거래소 쿠코인의 EU법인에 영업 중지를 명령했습니다. EU도 22차 제재안에 쿠코인 거래 금지를 넣었습니다. 쿠코인은 이에 항소했습니다.",
+      "interp": "쿠코인 EU 계정에 <b>자산</b>이 있다면 거래소 공지를 보고 출금 가능 여부를 확인하세요. 제재가 확정되면 이용이 더 어려워질 수 있습니다.",
+      "source": "Crowdfund Insider·CryptoPotato",
+      "read": 2,
+      "url": "https://www.crowdfundinsider.com/2026/12/328617-eu-considers-transaction-ban-on-kucoin-in-russia-sanctions-package-following-austrian-regulators-emergency-order/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "general",
+      "head": "연준 0.25%p 인상, 연 4~4.25%",
+      "desc": "미국 연준이 9일 기준금리를 0.25%포인트 올려 연 4~4.25%로 정했습니다. 12명 만장일치였고 올해 두 번째 인상입니다. 내년 말 금리 전망 중간값은 4.6%입니다.",
+      "interp": "변동금리 <b>대출·카드 이자</b>가 곧 오를 수 있으니 상환 계획을 점검하세요. 예금 금리도 오르니 고금리 예금 상품을 비교해 보세요.",
+      "source": "연방준비제도·Central Banking",
+      "read": 2,
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "연준",
+          "explain": "미국 중앙은행인 연방준비제도"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "policy",
+      "head": "하원 임시예산 통과, 셧다운 고비",
+      "desc": "하원이 9일 3월 19일까지 정부 예산을 잇는 임시예산안을 344대 74로 통과시켰습니다. 상원 표결은 무산돼 11일 밤 예산이 끊기면 셧다운이 시작됩니다.",
+      "interp": "셧다운이 되면 <b>여권·비자</b> 등 일부 연방 업무가 늦어질 수 있습니다. 예약된 이민 면접은 기관 공지로 진행 여부를 확인하세요.",
+      "source": "알자지라·Government Executive",
+      "read": 2,
+      "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "셧다운",
+          "explain": "예산이 끊겨 연방정부 일부 업무가 멈추는 상태"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "stocks",
+      "head": "브로드컴 배당 11%↑, 자사주 확대",
+      "desc": "브로드컴이 9일 분기 매출 354억 달러로 예상을 넘었다고 밝혔습니다. 분기 배당을 주당 0.72달러로 11% 올리고, 내년 말까지 200억 달러 자사주 매입도 승인했습니다.",
+      "interp": "브로드컴 주주라면 <b>배당 기준일</b>을 회사 공지로 확인하세요. 미국 배당은 현지 원천징수 뒤 거주국 세금 처리를 따로 챙겨야 합니다.",
+      "source": "CNBC·미국 증권거래위원회",
+      "read": 2,
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "자사주 매입",
+          "explain": "회사가 자기 주식을 사들여 주당 가치를 높이는 일"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "life",
+      "head": "미 우체국 국제요금, 1월 7.9%↑",
+      "desc": "미국 우정청이 내년 1월 17일부터 국제 우편·소포 요금을 평균 7.9% 올립니다. 국제 특급과 우선 국제우편 등이 대상입니다. 규제기관 심사 중이라 금액은 바뀔 수 있습니다.",
+      "interp": "한국 가족에게 보낼 <b>소포</b>는 1월 17일 전에 부치면 지금 요금이 적용됩니다. 나라별 인상 폭이 달라 우정청 요금표를 확인하세요.",
+      "source": "미국 우정청·Shippo",
+      "read": 2,
+      "url": "https://faq.usps.com/s/article/2027-Postage-Price-Changes",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "general",
+      "head": "몰디브 사이클론 접근, 항공 차질",
+      "desc": "드문 사이클론 '카아니'가 11일께 몰디브에 다가옵니다. 말레 공항은 10~12일 항공편 지연·결항 가능성을 알렸고, 리조트의 다이빙·해상 활동은 모두 중단됐습니다.",
+      "interp": "몰디브 여행 예정이면 <b>항공사·리조트</b>에 일정 변경 조건을 먼저 문의하세요. 수상비행기 이동이 막힐 수 있으니 여행자보험도 확인하세요.",
+      "source": "Maldives Independent·Arab News",
+      "read": 2,
+      "url": "https://maldivesindependent.com/environment/maldives-braces-for-cyclone-kaani-85b5",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    }
+  ],
+  "held": []
+}
