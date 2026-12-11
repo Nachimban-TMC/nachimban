@@ -1,0 +1,454 @@
+{
+  "number": 123,
+  "date": "2026-12-11",
+  "published": [
+    {
+      "region": "de",
+      "category": "general",
+      "head": "장기기증, 거부 안 하면 기증자로",
+      "desc": "연방하원이 9일 장기기증 '거부 의사 표시제'를 통과시켰습니다. 생전에 거부하지 않은 성인은 사후 기증자로 간주되며 2030년 적용 예정입니다. 연방상원 동의가 남았습니다.",
+      "interp": "기증을 원하지 않으면 <b>장기기증 등록부</b>에 미리 거부 의사를 남길 수 있습니다. 16세부터 온라인 등록이 가능하니 가족과도 뜻을 나눠 두세요.",
+      "source": "아포테켄 움샤우·ZDF",
+      "read": 3,
+      "url": "https://www.apotheken-umschau.de/gesundheitspolitik/widerspruchsregelung-bundestag-beschliesst-neue-organspende-regel-1647501.html",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "연방상원",
+          "explain": "독일 16개 주 정부 대표로 구성된 입법 기관"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "health",
+      "head": "신장약 케렌디아, 15일 판매 중단",
+      "desc": "바이엘이 신장질환·심부전 약 케렌디아(피네레논)를 15일부터 독일 시장에서 철수합니다. 공보험과의 약값 협상이 결렬됐기 때문입니다. 다른 나라의 판매와 허가에는 영향이 없습니다.",
+      "interp": "이 약을 복용 중이라면 <b>남은 처방분</b>을 확인하고 담당 의사와 대체 치료를 상의하세요. 약국 재고도 곧 끊길 수 있습니다.",
+      "source": "파마체우티셰 차이퉁·피어스파마",
+      "read": 2,
+      "url": "https://www.pharmazeutische-zeitung.de/bayer-nimmt-big-seller-finerenon-vom-markt-172226/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "공보험",
+          "explain": "소득에 따라 보험료를 내는 독일 법정 건강보험"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "2002~04년 면허증, 1월 19일까지 교체",
+      "desc": "2002~2004년 발급된 카드형 운전면허증은 2027년 1월 19일까지 바꿔야 합니다. 시험 없이 신분증과 생체 여권사진이면 됩니다. 기준은 출생연도가 아닌 발급일입니다.",
+      "interp": "면허증 앞면 <b>4a 항목</b>의 발급일을 먼저 확인하세요. 처리에 몇 주 걸릴 수 있으니 관할 운전면허청 예약을 서두르는 게 좋습니다.",
+      "source": "슈투트가르터 차이퉁·기가",
+      "read": 2,
+      "url": "https://www.stuttgarter-zeitung.de/panorama/frist-endet-bald-wer-jetzt-den-fuehrerschein-umtauschen-muss-79808348.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "생체 여권사진",
+          "explain": "얼굴 인식 기준에 맞춘 규격 증명사진"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "주유소 '12시 규칙' 폐지, 1월 상한제",
+      "desc": "연방하원 재정위원회가 9일 정오에만 가격 인상을 허용한 '12시 규칙' 폐지와 가격상한제 도입을 승인했습니다. 본회의·연방상원 표결이 남았습니다. 유류세 인하는 31일 끝납니다.",
+      "interp": "새해부터 주유소가 하루에 <b>여러 번 값을 올릴</b> 수 있게 됩니다. 연료 가격 비교 앱으로 시간대별 가격을 확인하고 주유하세요.",
+      "source": "연방하원·아우토 모토 운트 슈포르트",
+      "read": 2,
+      "url": "https://www.bundestag.de/1244166",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "가격상한제",
+          "explain": "정부가 정한 최고 가격 이상으로 팔지 못하게 하는 제도"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "general",
+      "head": "코스피 장중 4%대 급락, 사이드카",
+      "desc": "11일 코스피가 미국 증시 급락 여파로 장중 4.6% 내린 5,104까지 밀렸습니다. 올해 35번째 매도 사이드카가 발동됐습니다. 미국 금리 인상과 AI 자금난 우려가 겹쳤습니다.",
+      "interp": "한국 주식을 가진 분은 <b>급락장 추격 매도</b>를 서두르지 마세요. 원화 송금 계획이 있다면 환율 움직임도 함께 지켜보세요.",
+      "source": "세계일보·뉴스1",
+      "read": 2,
+      "url": "https://www.segye.com/newsView/20261211503948",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "For expats",
+      "terms": [
+        {
+          "term": "사이드카",
+          "explain": "주가 급등락 시 프로그램 매매를 5분간 멈추는 제도"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "life",
+      "head": "토스·케이뱅크 송금 무료, 31일 끝",
+      "desc": "토스뱅크와 케이뱅크의 해외송금 수수료 면제가 31일 종료될 예정입니다. 토스뱅크는 건당 3,900원을 면제해 왔습니다. 무증빙 송금 한도는 금융사 합산 연 10만 달러입니다.",
+      "interp": "연말 전에 보낼 돈이 있다면 <b>면제 기간 안에</b> 보내는 편이 유리합니다. 내년 수수료 조건은 각 은행 앱 공지로 확인하세요.",
+      "source": "SBS Biz·대한데일리",
+      "read": 2,
+      "url": "https://biz.sbs.co.kr/amp/article/20000322400",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "무증빙",
+          "explain": "송금 사유를 밝히는 서류 없이 보내는 방식"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "tax",
+      "head": "해외주식도 국외전출세, 1월부터",
+      "desc": "내년 1월 1일부터 이민 등으로 출국하는 사람의 해외주식도 국외전출세 대상입니다. 출국일에 판 것으로 보고 과세합니다. 출국 전 10년 중 5년 이상 국내 거주자가 대상입니다.",
+      "interp": "곧 해외로 이주할 계획이라면 <b>출국 전 보유 주식</b> 평가액을 점검하세요. 세부 요건은 세무사나 국세청에 확인하는 게 안전합니다.",
+      "source": "데일리안·한국경제",
+      "read": 3,
+      "url": "https://www.dailian.co.kr/news/view/1624572",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "국외전출세",
+          "explain": "해외 이주자의 보유 주식에 출국 때 매기는 양도소득세"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "general",
+      "head": "EU, 디지털 유로 도입 합의",
+      "desc": "EU가 10일 디지털 유로 도입에 정치적으로 합의했습니다. 미국 결제망 의존을 줄이려는 것으로 2027년 하반기 시범 운영, 2029년 도입이 목표입니다. 현금 사용도 보장합니다.",
+      "interp": "당장 바뀌는 것은 없지만 2029년부터 <b>유로 결제 방식</b>이 넓어질 수 있습니다. 1인당 보유 한도 등 세부 규정은 추후 확인하세요.",
+      "source": "유로뉴스·브뤼셀 시그널",
+      "read": 3,
+      "url": "https://www.euronews.com/2026/12/10/eu-agrees-digital-euro-in-push-to-break-reliance-on-visa-and-mastercard",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "디지털 유로",
+          "explain": "유럽중앙은행이 발행하는 전자 형태의 법정 화폐"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "stocks",
+      "head": "멜로즈 22%↑, 사모펀드 인수 제안",
+      "desc": "항공부품사 멜로즈 주가가 사모펀드 어드벤트·베인의 88억 파운드 인수 제안에 22% 뛰었습니다. 주당 700펜스에 배당을 더한 조건입니다. 정식 제안 시한은 1월 6일입니다.",
+      "interp": "유럽 상장사 인수합병이 잇따르며 <b>인수 기대 종목</b>이 주목받고 있습니다. 정식 제안 전이라 무산될 수도 있으니 유의하세요.",
+      "source": "AJ벨·시티AM",
+      "read": 2,
+      "url": "https://www.ajbell.co.uk/news/articles/melrose-industries-shares-leap-receives-gbp88-billion-takeover-bid",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "사모펀드",
+          "explain": "소수 투자자 돈을 모아 기업을 사고파는 투자 펀드"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "general",
+      "head": "셧다운 시한 오늘 밤, 상원 표결",
+      "desc": "미국 상원이 11일 하원의 3월 19일까지 임시예산을 표결합니다. 상원 자체 예산안은 45대 50으로 막혔습니다. 예산은 11일 자정 끊기며 민주당도 지지 뜻을 보였습니다.",
+      "interp": "표결이 늦어지면 <b>짧은 예산 공백</b>이 생길 수 있습니다. 여권·비자 등 연방기관 업무 예약이 있다면 운영 여부를 확인하세요.",
+      "source": "더힐·워싱턴타임스",
+      "read": 2,
+      "url": "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "임시예산",
+          "explain": "정식 예산 대신 일정 기간만 정부를 운영하게 하는 예산"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "stocks",
+      "head": "미국 기업 연말 배당 인상 잇따라",
+      "desc": "12월 들어 미국 기업 배당 인상이 잇따르고 있습니다. 그라코가 5.1%, 오웬스코닝이 5% 올렸고 이스트먼케미컬은 17년 연속 인상했습니다. 브리스톨마이어스는 0.8%입니다.",
+      "interp": "배당 인상은 <b>현금 흐름이 탄탄하다</b>는 신호로 읽힙니다. 미국 배당에는 현지 세금이 먼저 떼이니 실수령액을 확인하세요.",
+      "source": "모닝스타·다우존스",
+      "read": 2,
+      "url": "https://www.morningstar.com/news/business-wire/20261204806176/graco-increases-quarterly-dividend-51-percent",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "immigration",
+      "head": "이민법원 항소 기한, 17일부터 10일",
+      "desc": "미국 법무부가 이민판사 결정에 대한 항소 기한을 30일에서 10일로 줄이는 규정을 17일 시행합니다. 17일 이후 결정에 적용됩니다. 심리를 거친 망명 사건은 30일이 유지됩니다.",
+      "interp": "이민 재판이 진행 중이라면 <b>결정 직후 바로</b> 변호사와 항소 여부를 상의하세요. 기한을 넘기면 다툴 기회를 잃을 수 있습니다.",
+      "source": "CLINIC·연방관보",
+      "read": 3,
+      "url": "https://www.cliniclegal.org/resources/field-alert-high-impact-significant-changes-appellate-procedures-bia-111726",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "이민판사",
+          "explain": "미국 법무부 소속으로 추방 등 이민 사건을 심리하는 판사"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "general",
+      "head": "사이클론 카니, 오늘 몰디브 통과",
+      "desc": "사이클론 카니가 11일 몰디브를 지날 것으로 예보됐습니다. 시속 110~120km 강풍에 수상 스포츠가 중단됐고 공항은 비상 대응 중입니다. 리조트행 배편이 끊길 수 있습니다.",
+      "interp": "몰디브에 있거나 출발 예정이라면 <b>항공사 일정 변경</b> 공지를 확인하세요. 리조트 안내에 따라 안전한 곳에 머무세요.",
+      "source": "아랍뉴스·영국 외교부",
+      "read": 2,
+      "url": "https://www.arabnews.pk/world/maldives-suspends-water-sports-ahead-of-rare-cyclonic-storm-3009507",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "travel",
+      "head": "몽골 한국인 무비자, 31일 만료",
+      "desc": "몽골의 한국인 최대 90일 무비자 입국 허용이 31일 끝납니다. 연장 결정은 아직 확인되지 않았습니다. 지난해 말엔 연장 발표가 늦어 공항에서 불편을 겪은 사례가 있었습니다.",
+      "interp": "1월 이후 몽골에 갈 계획이라면 <b>주한 몽골대사관</b> 공지를 먼저 확인하세요. 연장 발표 전까지는 비자 준비도 고려하세요.",
+      "source": "법무부·트래블앤투어월드",
+      "read": 2,
+      "url": "https://www.travelandtourworld.com/news/article/f77gz9diq0ws/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    }
+  ],
+  "held": []
+}
