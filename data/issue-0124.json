@@ -1,0 +1,487 @@
+{
+  "number": 124,
+  "date": "2026-12-12",
+  "published": [
+    {
+      "region": "de",
+      "category": "general",
+      "head": "주유소 가격 상한제, 연방하원 통과",
+      "desc": "연방하원이 11일 주유소 가격 상한제를 의결했습니다. 1월부터 당국이 매일 최고가를 정하고 '12시 규칙'은 폐지됩니다. 우선 4개월 한시로, 18일 연방상원 표결이 남았습니다.",
+      "interp": "유류세 인하는 <b>31일</b> 끝납니다. 상한제로 큰 인하는 어렵다는 전망이 많으니 연말 전 <b>가격 앱</b>으로 주유소를 비교하세요.",
+      "source": "dpa-AFX·Verkehrsrundschau",
+      "read": 3,
+      "url": "https://de.investing.com/news/general-news/roundup-bundestag-beschliest-spritpreisdeckel-3808739",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "12시 규칙",
+          "explain": "주유소가 하루 한 번 정오에만 값을 올릴 수 있게 한 규정"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "health",
+      "head": "SBK 등 일부 공보험, 1월 보험료 인하",
+      "desc": "SBK가 1월부터 추가보험료를 3.8%에서 3.29%로 내립니다. 에너지BKK는 3.64%, 모빌은 3.69%로 인하를 의결했습니다. TK·바머·DAK는 17~18일 결정합니다.",
+      "interp": "가입한 보험사의 <b>추가보험료</b> 결정을 이달 안에 확인하세요. 오르는 곳이면 해지하고 다른 <b>공보험</b>으로 옮길 수 있습니다.",
+      "source": "SBK·Mobil Krankenkasse",
+      "read": 3,
+      "url": "https://www.sbk.org/presse/sbk-senkt-zusatzbeitrag-versicherte-profitieren-ab-2027-direkt/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "추가보험료",
+          "explain": "공보험사마다 기본 보험료에 더해 따로 정하는 보험료율"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "health",
+      "head": "영아 RSV 예방주사, 중환자 65% 감소",
+      "desc": "DAK 분석 결과 영아 RSV 예방항체 권고 뒤 입원이 1천 명당 29.2명에서 11.5명으로 줄었습니다. 중환자실 입원도 65% 감소했습니다. 겨울은 RSV 유행철입니다.",
+      "interp": "신생아나 첫 겨울을 맞는 영아가 있다면 <b>소아과</b>에서 RSV <b>예방항체</b> 접종 여부와 시기를 꼭 확인하세요.",
+      "source": "DAK·로베르트코흐연구소",
+      "read": 2,
+      "url": "https://regionalheute.de/rueckgang-schwerer-rsv-erkrankungen-bei-saeuglingen-1797050762/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "RSV",
+          "explain": "영유아에게 기관지염·폐렴을 일으키는 호흡기 바이러스"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "새해 불꽃놀이, 쾰른 다리도 금지",
+      "desc": "쾰른이 올해 처음 호헨촐레른·도이처·제버린 다리와 라인강변에서 31일 18시부터 폭죽 소지까지 금지합니다. 뮌헨도 도심 불꽃놀이와 중앙순환로 안쪽 폭죽을 금지합니다.",
+      "interp": "금지구역은 도시마다 다르고 <b>소지</b>만으로도 단속될 수 있습니다. 시청 누리집의 <b>금지구역 지도</b>를 미리 확인하세요.",
+      "source": "쾰른시·뮌헨시",
+      "read": 2,
+      "url": "https://muenchen.de/veranstaltungen/feuerwerk-silvester-2026-2027-regeln-boeller-verbot",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "general",
+      "head": "대법원장 탄핵소추 첫 가결",
+      "desc": "국회가 10일 조희대 대법원장 탄핵소추안을 찬성 169표로 가결했습니다. 헌정사상 처음입니다. 헌법재판소는 180일 안에 결정하며 그동안 선임대법관이 권한을 대행합니다.",
+      "interp": "헌재 결정 전까지 대법원장 직무만 멈춥니다. 한국에서 소송이 진행 중이라면 <b>재판 일정</b>을 <b>담당 변호사</b>와 확인하세요.",
+      "source": "MBC·법률신문",
+      "read": 2,
+      "url": "https://imnews.imbc.com/news/2026/politics/article/6872465_36911.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "선임대법관",
+          "explain": "대법관 가운데 임명 순서가 가장 앞선 대법관"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "health",
+      "head": "해외서 119 응급상담, 채팅으로",
+      "desc": "소방청이 10일부터 해외 체류 국민 응급의료상담을 119안전신고센터 실시간 채팅으로 바꿨습니다. 웹과 119신고 앱에서 씁니다. 현지 구급대 출동이 아닌 상담입니다.",
+      "interp": "해외에서 접속할 때만 쓸 수 있습니다. 응급처치를 한국어로 물을 수 있으니 <b>119신고 앱</b>을 미리 깔고, 위급하면 <b>현지 응급번호</b>부터 거세요.",
+      "source": "소방청·뉴스저널리즘",
+      "read": 2,
+      "url": "https://www.ngetnews.com/news/articleView.html?idxno=556890",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "For expats",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "policy",
+      "head": "선불충전금으로도 해외송금 가능",
+      "desc": "3일 개정 외국환거래법이 시행돼 기명식 선불충전금으로도 소액해외송금이 가능해졌습니다. 연 한도는 10만 달러입니다. 유학생 등록금·기숙사비도 결제대행업체로 냅니다.",
+      "interp": "쓰는 송금앱에서 충전금을 바로 보낼 수 있는지 <b>업체 공지</b>를 확인하세요. 무증빙 송금 한도는 금융사 합산 <b>연 10만 달러</b>입니다.",
+      "source": "재정경제부·한국소통투데이",
+      "read": 2,
+      "url": "https://www.kbcs.kr/news/article.html?no=501692",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "기명식",
+          "explain": "이름 등 실명 정보가 등록된 방식"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "general",
+      "head": "브렌트유 6% 급락, 8월 뒤 최저",
+      "desc": "브렌트유가 11일 6% 내린 배럴당 84.77달러로 마감해 8월 이후 최저입니다. 미국 하원의 이란 군사행동 제한 표결과 이스라엘 정권 교체로 긴장 완화 기대가 커졌습니다.",
+      "interp": "<b>난방유</b>를 채울 집은 시세를 보며 주문 시점을 고르세요. 다만 경유는 공급난 탓에 <b>덜 내릴</b> 수 있다는 분석이 나옵니다.",
+      "source": "StockTitan·Forbes",
+      "read": 2,
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "브렌트유",
+          "explain": "유럽·아시아 원유값의 기준이 되는 북해산 원유"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "stocks",
+      "head": "유럽증시 주간 2%↓, 은행주 약세",
+      "desc": "스톡스600 지수가 11일 0.64% 내린 643.67로 마감해 2주 만에 최저입니다. 은행주가 2.1% 떨어졌고 주간으로 약 2% 내렸습니다. AI 자금난 우려가 번졌습니다.",
+      "interp": "유럽 <b>은행주</b> 비중이 큰 ETF는 변동성이 커졌습니다. 17일 유럽중앙은행 금리 결정 전후로 흔들릴 수 있으니 <b>보유 비중</b>을 점검하세요.",
+      "source": "QNC News·Yahoo Finance",
+      "read": 2,
+      "url": "https://qncnews.com/2026/12/11/stoxx-600-ends-at-two-week-low-as-energy-and-bank-shares-weigh-on-europe/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "스톡스600",
+          "explain": "유럽 17개국 상장사 600곳 주가로 만든 지수"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "travel",
+      "head": "파리 공항 17~20일 파업 예고",
+      "desc": "파리 샤를드골·오를리 공항 운영사 직원 노조가 17일 새벽 5시부터 20일 자정까지 파업을 예고했습니다. 관제사와 항공사 직원은 대상이 아닙니다. 타결되면 철회될 수 있습니다.",
+      "interp": "성탄 전 파리 경유편을 탄다면 <b>항공사 앱</b>으로 운항 여부를 확인하세요. 보안검색 지연에 대비해 <b>평소보다 일찍</b> 공항에 가세요.",
+      "source": "Air Journal·Connexion",
+      "read": 2,
+      "url": "https://www.air-journal.fr/en/2026-11-29-aeroports-de-paris-cgt-and-fo-have-given-notice-of-a-strike-from-17-to-20-december-before-christmas-5280340",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "general",
+      "head": "미 상원 임시예산 통과, 셧다운 피해",
+      "desc": "미국 상원이 11일 임시예산안을 찬성 82표, 반대 14표로 통과시켰습니다. 대부분 연방기관 예산을 3월 19일까지 지원합니다. 트럼프 대통령은 서명하겠다는 뜻을 밝혔습니다.",
+      "interp": "서명되면 여권·이민 업무가 끊기지 않습니다. 다만 <b>3월 19일</b> 전에 또 협상해야 하니 이민 서류는 <b>미리</b> 내 두세요.",
+      "source": "뉴스1·헤럴드경제",
+      "read": 2,
+      "url": "https://www.news1.kr/world/usa-canada/6384680",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "임시예산안",
+          "explain": "본예산 합의 전까지 기존 수준의 지출을 한시로 허용하는 법안"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "immigration",
+      "head": "무비자 30일 넘게 머물면 주소신고",
+      "desc": "미국 이민국이 1월 8일부터 무비자(ESTA)로 30일 이상 머무는 방문자도 주소가 바뀌면 10일 안에 신고하게 했습니다. 우체국 주소 변경은 신고로 인정되지 않습니다.",
+      "interp": "오래 머무는 방문 가족이 이사하면 이민국 온라인 <b>AR-11</b>로 신고하세요. 어기면 <b>벌금</b> 대상이 될 수 있습니다.",
+      "source": "Fragomen·Latin Times",
+      "read": 3,
+      "url": "https://www.fragomen.com/insights/united-states-uscis-issues-updated-policy-guidance-on-reporting-a-change-of-address.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "ESTA",
+          "explain": "비자 없이 미국에 최대 90일 머물 수 있게 하는 전자여행허가"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "immigration",
+      "head": "재입국허가 서류, 21일부터 새 양식만",
+      "desc": "미국 이민국이 21일부터 재입국허가·여행허가 신청서 I-131을 2026년 4월판만 받습니다. 2025년 1월판은 반려됩니다. 우편 접수는 소인 날짜가 기준입니다.",
+      "interp": "장기 출국 전 재입국허가를 준비한다면 양식 아래 <b>판 날짜</b>를 확인하세요. 한 장이라도 옛 양식이면 <b>전체 반려</b>됩니다.",
+      "source": "National Law Review·VisaPro",
+      "read": 3,
+      "url": "https://natlawreview.com/article/uscis-issues-new-form-i-131-effective-immediately-no-grace-period-old-edition",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "I-131",
+          "explain": "영주권자 재입국허가·사전여행허가 등을 신청하는 미국 이민 서류"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "stocks",
+      "head": "반도체주 4% 반등, 나스닥 1%↑",
+      "desc": "11일 필라델피아 반도체지수가 4.24% 뛰며 나스닥이 1.1% 올랐습니다. S&P500은 0.28% 올랐고 다우는 0.31% 밀렸습니다. 주간으론 3% 넘게 빠졌습니다.",
+      "interp": "연준 금리 인상과 <b>AI 자금난</b> 우려로 하루 3%씩 흔들리는 장입니다. 원·달러 환율 변화도 <b>해외주식 수익</b>에 함께 반영해 보세요.",
+      "source": "AP(Chron)·CEO Economy",
+      "read": 2,
+      "url": "https://www.chron.com/business/article/how-major-us-stock-indexes-fared-friday-12-11-2026-22576930.php",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "필라델피아 반도체지수",
+          "explain": "미국 주요 반도체 기업 30곳 주가로 만든 지수"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "general",
+      "head": "이스라엘 새 총리 취임, 네타냐후 퇴진",
+      "desc": "이스라엘 의회가 10일 가디 아이젠코트 정부를 찬성 58표, 반대 50표로 승인했습니다. 아이젠코트는 15대 총리로 취임했고 네타냐후 정부는 막을 내렸습니다.",
+      "interp": "정권이 바뀌어도 <b>여행경보</b> 단계는 따로 정해집니다. 방문 전 <b>해외안전여행</b> 누리집에서 지역별 단계를 확인하세요.",
+      "source": "Times of Israel·NBC",
+      "read": 2,
+      "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "아이젠코트",
+          "explain": "이스라엘군 참모총장 출신의 정치인"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    }
+  ],
+  "held": []
+}
