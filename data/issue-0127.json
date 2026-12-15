@@ -1,0 +1,425 @@
+{
+  "number": 127,
+  "date": "2026-12-15",
+  "published": [
+    {
+      "region": "de",
+      "category": "general",
+      "head": "건강보험 개혁 2차안, 오늘 발표",
+      "desc": "정부 전문가위원회가 오늘 오전 11시 공보험 안정화 2차 권고안을 발표합니다. 전문가 10명이 2040년까지의 수입·지출 구조 개편을 다뤘습니다. 본인부담 확대 여부가 관심입니다.",
+      "interp": "권고안은 아직 법이 아니어서 당장 바뀌는 것은 없습니다. 진료비 <b>본인부담</b>이나 가족 무료가입 관련 내용이 담기는지 확인하세요.",
+      "source": "AFP",
+      "read": 3,
+      "url": "https://de.nachrichten.yahoo.com/kommission-stellt-zweiten-teil-empfehlungen-030909691.html",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "공보험",
+          "explain": "소득에 따라 보험료를 내는 독일의 법정 건강보험"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "디지털 운전면허, 16일 공개 예정",
+      "desc": "연방교통부 장관이 16일 휴대폰 운전면허를 공개합니다. 무료 i-Kfz 앱에 담기며 처음엔 독일 안에서만 쓸 수 있습니다. 화웨이폰 등 일부 기기에선 앱이 작동하지 않습니다.",
+      "interp": "단속 때는 <b>사진 신분증</b>을 함께 보여줘야 해 카드 면허는 계속 챙기세요. 실제 개통 날짜는 발표 뒤 앱 공지로 확인하세요.",
+      "source": "비전 모빌리티·넷츠벨트",
+      "read": 2,
+      "url": "https://vision-mobility.de/news/bilger-avisiert-digitalen-fuehrerschein-fuer-16-dezember-396487.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "i-Kfz 앱",
+          "explain": "연방자동차청이 만든 차량·면허 관리용 공식 앱"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "유류세 인하, 31일로 끝나",
+      "desc": "10월부터 시행된 휘발유·경유 에너지세 인하가 31일 끝납니다. 세금은 리터당 약 14센트, 부가세 포함 최대 약 17센트 내려간 상태였습니다. 연장 결정은 확인되지 않았습니다.",
+      "interp": "1월에 주유비가 오를 수 있으니 연말 이동 전에 <b>미리 주유</b>하는 것도 방법입니다. 주유소 가격 앱으로 지역별 값을 비교하세요.",
+      "source": "연방정부·KPMG",
+      "read": 2,
+      "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundespresseamt/entlastung-spritpreise-2453192",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "에너지세",
+          "explain": "휘발유·경유 등 연료에 매기는 독일 연방 소비세"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "labor",
+      "head": "폭스바겐 임금협상 2차, 오늘 열려",
+      "desc": "폭스바겐 노사가 오늘 츠비카우에서 2차 협상을 엽니다. 노조는 5% 인상을, 회사는 2027·28년 임금 동결을 요구합니다. 평화의무가 31일 끝나 1월부터 경고파업이 가능합니다.",
+      "interp": "<b>경고파업</b>이 시작되면 공장 지역 협력사와 물류에 영향이 갈 수 있습니다. 관련 업계는 노조가 제안한 1월 7일 3차 협상을 지켜보세요.",
+      "source": "아우토하우스·IG 메탈",
+      "read": 2,
+      "url": "https://www.autohaus.de/nachrichten/autohersteller/vw-tarifstreit-ig-metall-schlaegt-fortsetzung-im-januar-vor-3946451",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "평화의무",
+          "explain": "단체협약 기간 중 파업하지 않기로 한 노사의 의무"
+        },
+        {
+          "term": "경고파업",
+          "explain": "협상 압박을 위해 몇 시간에서 하루 정도 하는 짧은 파업"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "general",
+      "head": "이 대통령 G20 둘째 날, 페루 동포 만남",
+      "desc": "이재명 대통령이 오늘 G20 정상회의 에너지·혁신 세션에 참석합니다. 트럼프 대통령은 이 대통령을 만나겠다고 했지만 회담은 확정 전입니다. 16일엔 페루에서 동포간담회를 엽니다.",
+      "interp": "한미 회동이 열리면 <b>대미 투자</b>와 관세 후속 조치가 논의될 수 있습니다. 페루 동포는 대사관 공지로 간담회 참석 방법을 확인하세요.",
+      "source": "서울경제·미국의소리",
+      "read": 2,
+      "url": "https://m.sedaily.com/article/20126635",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "For expats",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "life",
+      "head": "정부 AI '모두의 AI' 오늘 출시",
+      "desc": "정부 AI 서비스 '모두의 AI'가 오늘 SKT 에이닷올, 카카오 톡톡박사, KT 이음큐브로 출시됩니다. 공공서비스 31개 연결이 계획됐고 KTX 대화형 예매도 준비 중입니다.",
+      "interp": "무료 범위와 요금 방식은 아직 확정되지 않았습니다. 해외에서 쓸 수 있는지는 각 앱의 <b>본인인증</b> 조건을 먼저 확인하세요.",
+      "source": "바이라인네트워크·과기정통부",
+      "read": 2,
+      "url": "https://byline.network/2026/12/2-504/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "general",
+      "head": "EU 22차 대러 제재 합의, 이번 주 채택",
+      "desc": "EU 대사들이 11일 22차 대러 제재에 합의해 이번 주 채택될 전망입니다. 러시아 은행 약 60곳과 거래를 막고 참전 군인 입국을 금지합니다. 기존 경제제재는 3년 연장됩니다.",
+      "interp": "러시아 관련 <b>송금·가상자산</b> 거래는 더 막힐 수 있습니다. 러시아·중앙아시아와 거래하는 분은 은행에 제한 여부를 확인하세요.",
+      "source": "로이터·조지아투데이",
+      "read": 2,
+      "url": "https://georgiatoday.ge/eu-agrees-on-22nd-package-of-sanctions-against-russia/",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "대러 제재",
+          "explain": "우크라이나 침공을 이유로 EU가 러시아에 가하는 경제·금융 제한 조치"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "policy",
+      "head": "벨기에 정부 붕괴, 예산 합의 실패",
+      "desc": "벨기에 국왕이 12일 데 웨버 총리의 내각 사퇴를 받아들였습니다. 5당 연정이 내년 예산 100억 유로 삭감에 합의하지 못했습니다. 조기 총선 여부는 아직 정해지지 않았습니다.",
+      "interp": "새 정부 구성에 몇 달이 걸릴 수 있어 <b>세금·복지</b> 개편이 늦어질 수 있습니다. 벨기에 거주자는 관공서 공지를 확인하세요.",
+      "source": "유로뉴스·알자지라",
+      "read": 2,
+      "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "연정",
+          "explain": "여러 정당이 함께 꾸리는 연립정부"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "stocks",
+      "head": "푸마, 손실 경고에 주가 10%대 급락",
+      "desc": "독일 스포츠용품 업체 푸마가 영업손실이 예상보다 커진다고 밝히자 14일 주가가 10% 넘게 떨어졌습니다. 유럽 증시 스톡스600은 0.2% 내렸고 방산주는 1.2% 하락했습니다.",
+      "interp": "개별 종목은 <b>실적 경고</b> 한 번에 크게 흔들립니다. 유럽중앙은행 금리 결정이 있는 17일 전후 변동성에 대비하세요.",
+      "source": "로이터",
+      "read": 2,
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-open-higher-strength-083245043.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "스톡스600",
+          "explain": "유럽 17개국 상장사 600곳으로 만든 대표 주가지수"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "general",
+      "head": "미중 관세 휴전 연장 예고, 회담 주목",
+      "desc": "트럼프 대통령이 1월 10일 끝나는 미중 무역 휴전을 연장하겠다고 밝혔습니다. G20 기간 시진핑 주석과 회담에서 논의합니다. 휴전은 중국산 추가 관세를 20%로 묶어 왔습니다.",
+      "interp": "연장이 무산되면 중국산 제품 값과 <b>관련 주가</b>가 흔들릴 수 있습니다. 회담 결과 발표 뒤 투자 비중을 점검하세요.",
+      "source": "알자지라·AP",
+      "read": 2,
+      "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "무역 휴전",
+          "explain": "서로 관세를 더 올리지 않기로 한 한시적 합의"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "life",
+      "head": "카드 금리 10% 상한 추진, 은행 반발",
+      "desc": "트럼프 대통령과 민주당이 카드 금리를 1년간 10%로 묶는 안을 추진하자 은행들이 저지 로비에 나섰습니다. 현재 평균 금리는 약 22%입니다. 워런 의원이 1월 법안을 냅니다.",
+      "interp": "아직 통과된 법이 없어 당장 금리가 바뀌지는 않습니다. 은행 측은 <b>카드 한도</b> 축소를 경고하니 카드 잔액을 미리 줄여 두세요.",
+      "source": "AP·워싱턴포스트",
+      "read": 2,
+      "url": "https://www.washingtonpost.com/politics/2026/12/13/credit-cards-interest-cap-trump-warren-banks/11b4c248-f6f4-11f1-bec4-04625276562d_story.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "stocks",
+      "head": "S&P500, 고점 대비 10%↓ 조정장",
+      "desc": "14일 S&P500 지수가 1.15% 내린 6,984.58로 마감해 10월 최고치보다 10.67% 낮아졌습니다. 반도체·기술주와 은행주가 약했습니다. 조정장에 다시 들어섰습니다.",
+      "interp": "<b>조정장</b>에서는 한꺼번에 사고팔기보다 나눠서 대응하는 편이 안전합니다. 해외주식 비중과 환율 영향을 함께 점검하세요.",
+      "source": "AP·야후파이낸스",
+      "read": 2,
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "조정장",
+          "explain": "주가가 최근 고점보다 10% 이상 떨어진 시장 상태"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "general",
+      "head": "일본 입국카드, 1월 질문 추가 예정",
+      "desc": "일본이 2027년 1월부터 입국카드에 '일본 법령을 지킬 의향'을 묻는 질문을 추가할 예정입니다. 비지트재팬웹 사전등록자도 답해야 합니다. 최종 규정과 시행일은 확정 전입니다.",
+      "interp": "연초 일본 여행자는 출국 전 <b>비지트재팬웹</b> 화면이 바뀌었는지 확인하세요. 시행일은 출입국재류관리청 공지로 확인하는 것이 안전합니다.",
+      "source": "타임아웃 도쿄·KPMG",
+      "read": 2,
+      "url": "https://www.timeout.com/tokyo/news/do-you-intend-to-comply-with-japanese-laws-and-regulations-120826",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "비지트재팬웹",
+          "explain": "일본 입국 심사·세관 신고를 미리 하는 정부 온라인 서비스"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    }
+  ],
+  "held": []
+}
