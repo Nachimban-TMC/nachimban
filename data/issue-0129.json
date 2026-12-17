@@ -1,0 +1,555 @@
+{
+  "number": 129,
+  "date": "2026-12-17",
+  "published": [
+    {
+      "region": "de",
+      "category": "general",
+      "head": "임대법 개정안, 오늘 하원 표결",
+      "desc": "연방하원이 오늘 월세 상한제를 강화하는 임대법 개정안을 표결합니다. 주 지정 지역에선 지수연동 월세가 연 3% 넘게 오르면 초과분 절반만 반영합니다. 가구 할증도 밝혀야 합니다.",
+      "interp": "<b>지수연동 월세</b> 계약이라면 통과 뒤 다음 인상분 계산법을 확인하세요. 가구 딸린 집은 <b>가구 할증</b> 내역을 집주인에게 물어보세요.",
+      "source": "독일 연방하원·dpa",
+      "read": 3,
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "지수연동 월세",
+          "explain": "소비자물가 변동에 맞춰 해마다 조정되는 월세 계약"
+        },
+        {
+          "term": "월세 상한제",
+          "explain": "새 계약 월세를 지역 평균의 110% 안으로 묶는 제도"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "전기 기본공급사 300여 곳, 1월 인상",
+      "desc": "전기 기본공급사 300곳 넘게 연말연초 요금을 평균 8% 안팎 올립니다. 페리복스는 연 4천kWh 가구가 약 128유로 더 낸다고 봤습니다. 인상 통지를 받으면 특별해지가 됩니다.",
+      "interp": "인상 편지를 받았다면 <b>특별해지권</b>으로 위약금 없이 옮길 수 있습니다. 비교포털에서 기본공급보다 싼 <b>요금제</b>를 먼저 찾아보세요.",
+      "source": "페리복스·외코테스트",
+      "read": 3,
+      "url": "https://www.oekotest.de/geld-versicherungen/so-viel-teurer-werden-strom-und-gas-millionen-haushalte-betroffen_602322_1.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "기본공급사",
+          "explain": "따로 계약하지 않은 가구에 전기를 대는 지역 대표 사업자"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "성탄 소포·편지, 21일까지 부치세요",
+      "desc": "도이체포스트는 성탄 전 국내 배달을 받으려면 소포와 편지를 21일 월요일까지 부치라고 안내했습니다. 등기와 DHL 특급은 22일까지입니다. 해외 우편은 마감이 훨씬 이릅니다.",
+      "interp": "한국행 선물은 일반 소포로는 늦었을 수 있으니 <b>특급 배송</b> 가능 여부를 확인하세요. 국내 소포는 <b>21일</b> 우체국 마감 시간도 챙기세요.",
+      "source": "도이체포스트·모비플립",
+      "read": 2,
+      "url": "https://www.deutschepost.de/weihnachtspost",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "페니 올리브유, 유리 조각 회수",
+      "desc": "페니가 전국에서 판 오르토 미오 올리브유 750ml를 회수합니다. 유리 조각이 들었을 수 있습니다. 대상은 로트 LRE05-1 6292, 유통기한 2027년 6월 19일 병입니다.",
+      "interp": "집에 있는 병의 <b>로트 번호</b>를 확인하고, 해당되면 먹지 말고 매장에 가져가세요. 영수증이 없어도 <b>환불</b>된다고 안내됐습니다.",
+      "source": "외코테스트·몬로제",
+      "read": 2,
+      "url": "https://www.oekotest.de/essen-trinken/rueckruf-von-olivenoel-es-enthaelt-moeglicherweise-fremdkoerper-aus-glas_602469_1.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "로트",
+          "explain": "같은 날 같은 설비에서 만든 제품 묶음을 가리키는 번호"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "policy",
+      "head": "작센안할트, 방송협약 해지 결의",
+      "desc": "작센안할트 주의회 다수가 방송협약 해지에 찬성했습니다. AfD 주정부는 수신료 폐지가 목표입니다. 다만 효력은 빨라야 2027년 말이고, 월 18.36유로 수신료는 계속 냅니다.",
+      "interp": "작센안할트에 살아도 <b>방송수신료</b>는 당분간 그대로 내야 합니다. 안 내면 독촉장이 오니 <b>자동이체</b>는 유지하세요.",
+      "source": "ZDF·유로뉴스",
+      "read": 3,
+      "url": "https://www.zdfheute.de/politik/deutschland/afd-medien-staatsvertraege-sachsen-anhalt-kuendigung-100.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "방송협약",
+          "explain": "16개 주가 공영방송 운영과 수신료를 함께 정한 주간 협약"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "general",
+      "head": "통합 대한항공 출범, 1월 할증료↓",
+      "desc": "대한항공이 오늘 아시아나와 통합을 마치고 통합 대한항공으로 출범합니다. 1월 발권 국제선 유류할증료는 8단계 내려, 인천발 유럽 편도가 23만2900원으로 10만 원 남짓 줍니다.",
+      "interp": "한국 출발 항공권은 <b>1월 1일 이후 발권</b>하면 할증료를 아낄 수 있습니다. 할증료는 탑승일이 아니라 <b>발권일</b> 기준입니다.",
+      "source": "연합뉴스·뉴데일리",
+      "read": 3,
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650264.html",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "For expats",
+      "terms": [
+        {
+          "term": "유류할증료",
+          "explain": "국제 항공유 가격에 따라 항공권에 붙는 추가 요금"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "visa",
+      "head": "K-ETA 해킹, 외국인 1만2천 명 유출",
+      "desc": "법무부가 전자여행허가 누리집이 13일 공격받아 외국인 약 1만2천 명의 신청 정보가 유출된 것으로 보인다고 밝혔습니다. 비자포털·하이코리아도 공격받아 유출 여부를 확인 중입니다.",
+      "interp": "외국 국적 가족이 <b>K-ETA</b>나 한국 비자를 신청했다면 법무부 개별 통지를 확인하세요. 출입국 기관을 사칭한 <b>피싱 메일</b>에 주의하세요.",
+      "source": "법무부·코리아중앙데일리",
+      "read": 3,
+      "url": "https://moj.go.kr/bbs/moj/183/613244/artclView.do",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "전자여행허가",
+          "explain": "무비자 입국 외국인이 출발 전 온라인으로 받는 한국 입국 허가"
+        },
+        {
+          "term": "하이코리아",
+          "explain": "외국인 체류 민원을 처리하는 법무부 온라인 창구"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "policy",
+      "head": "재외동포청 내년 예산 37% 늘어",
+      "desc": "재외동포청 내년 예산이 1542억 원으로 36.8% 늘었습니다. 한글학교 지원은 195억에서 255억 원으로 늘고, 온라인 민원용 디지털 통합플랫폼에 34억 원이 새로 들어갑니다.",
+      "interp": "한글학교 운영진은 내년 <b>지원 공모</b> 일정을 공관에 확인하세요. 새 <b>통합플랫폼</b>이 열리면 해외에서 민원 처리가 쉬워질 전망입니다.",
+      "source": "재외동포청·정책브리핑",
+      "read": 2,
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148956705",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "pension",
+      "head": "군복무 전 기간, 1월부터 연금 인정",
+      "desc": "1월 1일 이후 전역자부터 실제 복무기간 전체가 국민연금 가입기간으로 인정됩니다. 육군 18개월, 해군 20개월, 공군 21개월입니다. 12개월 상한은 사라지고 소급은 안 됩니다.",
+      "interp": "자녀가 곧 입대한다면 <b>가입기간</b>이 늘어나 나중 연금에 유리합니다. 크레딧은 현금이 아니라 <b>노령연금</b> 계산에 더해집니다.",
+      "source": "보건복지부·SBS Biz",
+      "read": 2,
+      "url": "https://biz.sbs.co.kr/amp/article/20000337906",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "국민연금 가입기간",
+          "explain": "보험료를 낸 것으로 인정되는 기간으로 연금액을 정하는 기준"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "general",
+      "head": "파리 공항·에어프랑스 파업 시작",
+      "desc": "파리 샤를드골·오를리 공항 운영사 노조가 오늘부터 20일까지 파업합니다. 에어프랑스·트랜사비아 조종사와 승무원도 26일까지 파업을 예고했습니다. 대규모 결항 발표는 없습니다.",
+      "interp": "연휴 파리 경유편은 출발 전 <b>항공사 앱</b>에서 운항 여부를 확인하세요. 항공사 직원 파업으로 결항되면 <b>최대 600유로</b> 보상 대상일 수 있습니다.",
+      "source": "세라그레브·투르마그",
+      "read": 3,
+      "url": "https://www.cestlagreve.fr/greve/aeroports-paris-decembre-2026/",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "트랜사비아",
+          "explain": "에어프랑스-KLM 그룹의 저비용 항공사"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "invest",
+      "head": "유럽중앙은행 오늘 결정, 정점 논쟁",
+      "desc": "유럽중앙은행이 오늘 14시 15분 올해 마지막 금리를 발표합니다. 로이터 조사에서 71명 전원이 예금금리 2.75% 인상을 예상했고, 46명은 이번이 금리 정점이라고 봤습니다.",
+      "interp": "변동금리 대출이 있다면 다음 <b>이자 조정일</b>을 확인하세요. 예금은 발표 뒤 은행별 <b>정기예금 금리</b>를 비교해 보세요.",
+      "source": "로이터·악티엔체크",
+      "read": 2,
+      "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-71-von-71-oekonomen-erwarten-275-prozent-46-sehen-darin-den",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "예금금리",
+          "explain": "은행이 중앙은행에 돈을 맡길 때 받는 이자율로 유로존 기준금리 역할"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "travel",
+      "head": "암스테르담 숙박세, 1월부터 16%",
+      "desc": "암스테르담 시의회가 숙박세를 1월 1일부터 숙박비의 12.5%에서 16%로 올렸습니다. 이후 해마다 1%포인트씩 올려 20%까지 높일 계획입니다. 호텔 업계는 소송 중입니다.",
+      "interp": "연초 암스테르담 여행은 숙소 요금에 <b>숙박세 포함</b> 여부를 확인하세요. 현장 결제라면 <b>16%</b>가 따로 붙을 수 있습니다.",
+      "source": "NL타임스·NH뉴스",
+      "read": 2,
+      "url": "https://nltimes.nl/2026/11/12/amsterdam-approves-sharp-tourist-tax-increase-despite-objections-businesses",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "general",
+      "head": "미중 정상 만찬, 반도체 협력 언급",
+      "desc": "트럼프·시진핑 두 정상이 15일 반도체·AI 협력을 논의했다고 중국이 밝혔습니다. 1월 10일 끝나는 무역 휴전은 연장이 추진됩니다. 백악관은 수출 정책 변화가 없다고 했습니다.",
+      "interp": "휴전이 연장되면 중국산 제품의 <b>가격 인상</b> 압력이 잠시 줄어듭니다. 반도체주 투자자는 <b>수출 규제</b> 관련 발표를 지켜보세요.",
+      "source": "CNBC·블룸버그",
+      "read": 3,
+      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "무역 휴전",
+          "explain": "서로 관세를 더 올리지 않기로 한 한시적 합의"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "visa",
+      "head": "H-1B 적정임금, 2월 9일부터 인상",
+      "desc": "미국 노동부가 H-1B·영주권 노동허가의 적정임금 인상 규정을 11일 공포했습니다. 1단계 기준이 하위 17%에서 34% 선으로 오릅니다. 2월 9일 이후 신청분부터 적용됩니다.",
+      "interp": "비자 연장이나 <b>고용주 변경</b>을 앞뒀다면 2월 9일 전에 신청할지 회사와 상의하세요. 이미 승인된 건과 <b>진행 중인 신청</b>은 영향이 없습니다.",
+      "source": "머시 로펌·렉솔로지",
+      "read": 3,
+      "url": "https://www.murthy.com/2026/12/11/newsflash-dol-issues-final-rule-increasing-prevailing-wage-levels-for-h1b-h1b1-e-3-and-perm/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "적정임금",
+          "explain": "외국인을 고용할 때 지급해야 하는 지역·직종별 최저 임금 기준"
+        },
+        {
+          "term": "H-1B",
+          "explain": "미국 전문직 취업비자"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "stocks",
+      "head": "나스닥 1.5%↑, 올해 다시 플러스",
+      "desc": "16일 나스닥이 1.48% 올라 올해 수익률이 다시 플러스가 됐습니다. 엔비디아가 3.4% 반등했고 S&P500은 1.17% 올랐습니다. 다우는 5일 연속 하락을 끊었습니다.",
+      "interp": "하루 반등만으로 추세를 단정하긴 어렵습니다. 오늘 장 마감 뒤 나오는 <b>마이크론 실적</b>이 <b>반도체주</b> 흐름의 다음 분기점입니다.",
+      "source": "CNBC·인베스팅닷컴",
+      "read": 2,
+      "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "S&P500",
+          "explain": "미국 대형주 500개로 구성된 대표 주가지수"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "general",
+      "head": "6개국 비자 시스템 뚫려, 한국인도",
+      "desc": "보안 연구원이 에티오피아·가나 등 6개국 출입국 시스템 취약점을 공개했습니다. 에티오피아 전자비자 신청서 131만 건이 노출됐고 한국인이 9843건이었습니다. 지금은 고쳐졌습니다.",
+      "interp": "해당 국가 <b>전자비자</b>를 신청한 적 있다면 여권 정보를 노린 사칭 연락에 주의하세요. 여권 사본 유출이 걱정되면 <b>재발급</b>을 검토하세요.",
+      "source": "파이낸셜뉴스·아시아경제",
+      "read": 3,
+      "url": "https://www.fnnews.com/news/202612120117178887",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "travel",
+      "head": "캐나다 포터항공 파업 철회",
+      "desc": "캐나다 포터항공과 조종사 노조가 파업 시한 직전 잠정 합의했습니다. 17일 저녁부터 가능했던 파업이 피해져 모든 항공편이 예정대로 뜹니다. 조종사 920명이 찬반투표를 합니다.",
+      "interp": "연휴에 <b>포터항공</b>을 예약했다면 변경 없이 그대로 타면 됩니다. 찬반투표 결과가 나올 때까지 <b>항공사 공지</b>는 가끔 확인하세요.",
+      "source": "CBC·글로벌뉴스",
+      "read": 2,
+      "url": "https://cbc.ca/news/canada/porter-pilots-deal-no-strike-9.7465034",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    }
+  ],
+  "held": []
+}
