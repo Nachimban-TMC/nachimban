@@ -1,0 +1,472 @@
+{
+  "number": 132,
+  "date": "2026-12-20",
+  "published": [
+    {
+      "region": "de",
+      "category": "general",
+      "head": "주유 상한제 1월 6일 시행 확정",
+      "desc": "연방참사원이 18일 법안 35개를 통과시켜 주유소 가격 상한제가 1월 6일부터 시행됩니다. 유류세 인하는 연말에 끝납니다. 전기세 인하와 2027년 예산안도 함께 확정됐습니다.",
+      "interp": "유류세 인하가 끝나고 상한제가 시작되는 <b>1월 1~5일</b>엔 기름값이 잠시 오를 수 있습니다. 연말에 <b>미리 주유</b>해 두세요.",
+      "source": "베크 악투엘·연방참사원",
+      "read": 3,
+      "url": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/bundesrat-gesetze-afd-spritpreisdeckel-bundeshaushalt-stromsteuer-pflegereform-2026-12-18",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "연방참사원",
+          "explain": "16개 주 정부 대표로 구성된 독일 의회의 상원"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "health",
+      "head": "무자녀 요양보험료 1월부터 4.5%",
+      "desc": "1월 1일부터 23세 이상 무자녀 가입자 할증이 0.6%p에서 0.9%p로 올라 요양보험료율이 4.5%가 됩니다. 일반 요율 3.6%는 그대로이며 참사원이 18일 확정했습니다.",
+      "interp": "1월 급여명세서에서 <b>요양보험 공제액</b>을 확인하세요. 자녀가 있다면 회사나 보험사에 <b>자녀 증빙</b>이 제출됐는지 살피세요.",
+      "source": "베크 악투엘·인프랑켄",
+      "read": 3,
+      "url": "https://www.infranken.de/ratgeber/karriere-geld/pflegeversicherung-hoehere-beitraege-fuer-kinderlose-ab-2027-art-6399971",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "할증",
+          "explain": "자녀가 없는 가입자에게 기본 요율에 더 얹어 받는 보험료"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "travel",
+      "head": "ICE 건널목 사고, 23일까지 차질",
+      "desc": "포츠담 인근 건널목에서 ICE가 승용차와 부딪혀 차에 탄 2명이 숨졌습니다. 승객 약 120명은 무사했습니다. 베를린–마그데부르크·하노버 노선은 23일까지 차질이 예상됩니다.",
+      "interp": "성탄 연휴에 <b>베를린–하노버 구간</b>을 탄다면 우회 운행으로 늦어질 수 있습니다. 출발 전 <b>DB 내비게이터</b> 앱을 확인하세요.",
+      "source": "ZDF·타게스슈피겔",
+      "read": 3,
+      "url": "https://www.zdfheute.de/panorama/ice-unfall-brandenburg-tote-100.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "health",
+      "head": "독감 신고 일주일 새 두 배",
+      "desc": "로베르트코흐연구소에 7~13일 신고된 독감 감염이 7,140건으로 전주 3,605건의 두 배였습니다. 연구소는 유행 시작이 가까워졌다고 봤습니다. 호흡기 질환도 매우 많습니다.",
+      "interp": "아직 접종하지 않았다면 <b>지금 맞아도 늦지 않습니다</b>. 열이 나면 집에 머물고, 고위험군은 <b>가정의</b>에게 먼저 전화하세요.",
+      "source": "독일약사신문·ZDF",
+      "read": 3,
+      "url": "https://www.deutsche-apotheker-zeitung.de/news/artikel/2026/12/17/grippewelle-ante-portas-oder-ist-sie-schon-da",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "로베르트코흐연구소",
+          "explain": "감염병 감시와 예방접종 권고를 맡는 독일 연방 공중보건 기관"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "health",
+      "head": "린네만 장관, 공보험사 개혁 추진",
+      "desc": "린네만 보건장관이 내년 공보험사 개혁을 추진한다고 밝혔습니다. 디지털화와 예방에 초점을 두고 모든 보험사에 같은 서비스 기준을 요구합니다. 응급실 직행 수수료는 미정입니다.",
+      "interp": "당장 바뀌는 것은 없습니다. 보험사가 <b>합병</b>되면 안내문이 오니, 받으면 <b>추가보험료</b>와 혜택을 다른 곳과 비교해 보세요.",
+      "source": "ZDF·GMX",
+      "read": 3,
+      "url": "https://www.zdfheute.de/politik/deutschland/linnemann-krankenkassen-reform-durchsetzen-100.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "general",
+      "head": "청와대 '미군 발언, 무역 맥락'",
+      "desc": "청와대는 19일 트럼프 대통령의 주한미군 철수 언급을 무역적자 맥락으로 본다며 과도한 해석을 경계했습니다. 실제 병력은 그가 말한 4만5천 명이 아닌 약 2만8,500명입니다.",
+      "interp": "당장 철수 결정은 없지만 <b>무역 협상</b> 결과에 따라 다시 거론될 수 있습니다. 큰돈 송금은 <b>환율 흐름</b>을 보며 나눠 하세요.",
+      "source": "경향신문·SBS",
+      "read": 3,
+      "url": "https://www.khan.co.kr/article/202612191520001/",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "For expats",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "general",
+      "head": "우크라이나·몰도바, 가입협상 막바지",
+      "desc": "헝가리 마자르 총리가 EU 정상회의에서 거부권을 거둬 우크라이나·몰도바의 남은 가입협상 분야 두 곳을 연내 열 수 있게 됐습니다. 농업이 포함되며 실제 가입까지는 수년이 걸립니다.",
+      "interp": "당장 바뀌는 것은 없습니다. 협상이 진척되면 <b>농산물 시장</b>과 <b>노동 이동</b> 규정이 달라질 수 있으니 흐름을 지켜보세요.",
+      "source": "유로뉴스·키이우인디펜던트",
+      "read": 3,
+      "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "거부권",
+          "explain": "회원국 한 곳이라도 반대하면 결정을 막을 수 있는 권한"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "life",
+      "head": "비유로 국가 은행, 1월 9일 즉시이체",
+      "desc": "1월 9일부터 스웨덴·폴란드 등 비유로 EU 국가 은행도 유로 즉시이체를 받을 수 있어야 합니다. 이들 은행의 송금 기능과 수취인 이름 확인은 7월 9일까지 갖춰야 합니다.",
+      "interp": "독일에서 폴란드·스웨덴 계좌로 유로를 보낼 때 <b>몇 초 만에 도착</b>하게 됩니다. 수수료는 은행마다 다르니 <b>요금표</b>를 확인하세요.",
+      "source": "유럽중앙은행·월드라인",
+      "read": 3,
+      "url": "https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.ht.html",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "즉시이체",
+          "explain": "24시간 언제든 10초 안에 돈이 도착하는 계좌이체"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "stocks",
+      "head": "유럽증시 이틀 반등, 주간 상승",
+      "desc": "범유럽 STOXX 600 지수가 18일 1%대 올라 644선 안팎에서 마감했습니다. 앞선 닷새 동안 4% 가까이 빠졌다가 이틀 연속 반등해 주간으로는 소폭 상승으로 돌아섰습니다.",
+      "interp": "연말엔 <b>거래량이 줄어</b> 작은 소식에도 크게 움직일 수 있습니다. 매매 전 <b>호가와 체결 가격</b>을 한 번 더 확인하세요.",
+      "source": "로이터·야후파이낸스",
+      "read": 3,
+      "url": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---18th-december-2026",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "STOXX 600",
+          "explain": "유럽 17개국 대형·중형주 600개로 만든 대표 주가지수"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "general",
+      "head": "미국 홍역 사망 22명, 35년 만 최악",
+      "desc": "미국 질병통제예방센터가 18일 올해 홍역 사망자를 22명으로 늘렸습니다. 전주엔 17명이었습니다. 확진자는 17일 기준 47개 지역 9,210명으로 35년 만에 가장 많습니다.",
+      "interp": "가족의 <b>MMR 접종 기록</b>을 확인하고 아이가 2회를 다 맞았는지 보세요. 기록이 없으면 <b>소아과·약국</b>에 추가 접종을 문의하세요.",
+      "source": "로이터·하와이트리뷴헤럴드",
+      "read": 3,
+      "url": "https://www.hawaiitribune-herald.com/2026/12/19/nation-world-news/news-in-brief-for-december-19/",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "immigration",
+      "head": "사전여행허가 출국도 입국금지 위험",
+      "desc": "미국 이민국이 18일 불법체류 판단 지침을 바꿔 바로 시행했습니다. 한 번에 180일 넘게 불법체류했다면 사전여행허가로 출국해도 3년·10년 입국 금지에 걸릴 수 있습니다.",
+      "interp": "영주권 심사 중 <b>체류 공백</b>이 있었다면 출국 전 반드시 <b>이민 변호사</b>와 상담하세요. 이미 받은 허가증도 안전을 보장하지 않습니다.",
+      "source": "미국 이민국·머시 로펌",
+      "read": 3,
+      "url": "https://www.uscis.gov/policy-manual/updates",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "사전여행허가",
+          "explain": "영주권 심사 중 미국을 떠났다 돌아올 수 있게 하는 허가서"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "stocks",
+      "head": "뉴욕증시 사흘 상승, 주간 3%↑",
+      "desc": "18일 S&P500이 1.46% 오른 7,301에 마감해 사흘째 올랐고 주간으로는 약 3.3% 상승했습니다. 나스닥은 1.92% 올랐고 실적을 낸 마이크론은 6%대 내렸습니다.",
+      "interp": "연말엔 <b>손실 상계용 매도</b>로 변동이 커질 수 있습니다. 미국 거주자는 <b>12월 31일 거래분</b>까지 올해 세금에 반영됩니다.",
+      "source": "야후파이낸스·스톡타이탄",
+      "read": 3,
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "S&P500",
+          "explain": "미국 대형주 500개로 만든 대표 주가지수"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "labor",
+      "head": "캘리포니아 최저임금 1월 17.40달러",
+      "desc": "1월 1일부터 캘리포니아주 최저임금이 시간당 16.90달러에서 17.40달러로 오릅니다. 면제직 최저 연봉은 7만2,384달러입니다. 패스트푸드 업종은 20달러 그대로입니다.",
+      "interp": "한인 업소를 운영한다면 <b>1월 첫 급여</b>부터 새 시급을 반영하세요. 시·카운티 기준이 더 높을 수 있으니 <b>지역 최저임금</b>도 확인하세요.",
+      "source": "캘리포니아 주지사실·폭스LA",
+      "read": 3,
+      "url": "https://www.gov.ca.gov/2026/07/31/governor-newsom-announces-california-will-raise-statewide-minimum-wage/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "면제직",
+          "explain": "초과근무수당 대상에서 빠지는 관리·전문직 정규 직원"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "general",
+      "head": "호주 내무부 해킹, 일부 서비스 중단",
+      "desc": "호주 내무부가 20일 사이버 공격을 받아 일부 온라인 신청서와 포털을 예방 차원에서 닫았습니다. 핵심 업무는 아니라고 밝혔지만 대상 서비스와 복구 시점은 공개하지 않았습니다.",
+      "interp": "<b>비자 신청</b>이나 서류 제출이 막히면 시간을 두고 다시 시도하세요. 내무부를 사칭해 정보를 요구하는 <b>메일·문자</b>엔 답하지 마세요.",
+      "source": "가디언·티커뉴스",
+      "read": 3,
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "travel",
+      "head": "콴타스링크 조종사 쟁의, 27일까지",
+      "desc": "콴타스 자회사 조종사들이 27일까지 쟁의에 나서 20일 낮까지 최소 10편이 결항됐습니다. 일부 노조는 주요 노선 운항 거부도 예고해 성탄 연휴 호주 국내선 차질이 우려됩니다.",
+      "interp": "호주 국내선을 예약했다면 <b>콴타스 앱</b>에서 운항 여부를 확인하세요. 결항되면 <b>대체편과 환불</b> 중 무엇을 받을지 바로 정하세요.",
+      "source": "ABC·SBS",
+      "read": 3,
+      "url": "https://abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    }
+  ],
+  "held": []
+}
