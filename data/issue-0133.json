@@ -1,0 +1,491 @@
+{
+  "number": 133,
+  "date": "2026-12-21",
+  "published": [
+    {
+      "region": "de",
+      "category": "general",
+      "head": "베를린, 성탄시장 위험인물 구금",
+      "desc": "베를린 경찰이 19일 성탄시장 출입이 금지된 23세 이슬람 위험인물을 구금했습니다. 금지를 어기고 시장에 간 탓이며 25일까지 갇힙니다. 구체적인 테러 계획은 확인되지 않았습니다.",
+      "interp": "성탄시장에선 <b>큰 가방 검색</b>이 있을 수 있습니다. 사람이 붐비는 저녁엔 <b>비상구 위치</b>를 먼저 확인하세요.",
+      "source": "타게스슈피겔·dpa",
+      "read": 3,
+      "url": "https://www.tagesspiegel.de/berlin/um-anschlag-auf-weihnachtsmarkte-zu-verhindern-berliner-polizei-schickt-islamistischen-gefahrder-bis-zum-ersten-feiertag-in-gewahrsam-16430857.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "위험인물",
+          "explain": "경찰이 테러 등 중대 범죄를 저지를 수 있다고 보고 감시하는 사람"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "welfare",
+      "head": "아동수당 1월 인상 늦어져, 259유로",
+      "desc": "아동수당을 267유로로 올리는 소득세 개혁법이 연내 통과되지 못했습니다. 1월엔 지금처럼 259유로가 나갑니다. 연방참사원 다음 회의는 1월 29일이며 소급 지급을 추진합니다.",
+      "interp": "1월 입금액이 <b>259유로</b>여도 오류가 아닙니다. 차액 소급은 법 통과 뒤 <b>가족금고 공지</b>로 확인하세요.",
+      "source": "슈투트가르터 나흐리히텐·뷔르거겔트",
+      "read": 3,
+      "url": "https://www.stuttgarter-nachrichten.de/wirtschaft/kindergeld-erhoehung-auf-267-verzoegert-sich-79872017.html",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "연방참사원",
+          "explain": "독일 16개 주 정부 대표가 모여 연방 법안을 심의하는 기관"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "health",
+      "head": "혈전약 아픽사반, 복제약 전환",
+      "desc": "혈전 예방약 엘리퀴스(아픽사반) 특허가 끝나 12월부터 복제약이 대거 나왔습니다. 약국은 최대 100만 명의 약이 바뀔 것으로 봅니다. 공보험은 10억 유로 넘게 아낄 전망입니다.",
+      "interp": "약 모양이 바뀌어도 <b>성분·용량</b>은 같습니다. 처방을 새로 받을 때 <b>복용량</b>을 약사에게 다시 확인하세요.",
+      "source": "약학신문·AOK",
+      "read": 3,
+      "url": "https://www.pharmazeutische-zeitung.de/da-kommt-viel-arbeit-auf-die-apotheken-zu-172410/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "복제약",
+          "explain": "특허가 끝난 약과 같은 성분으로 만든 값싼 약"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "성탄 귀성길, 23일 가장 막혀",
+      "desc": "독일자동차클럽(ADAC)은 성탄 연휴 고속도로가 23일 수요일에 가장 붐빈다고 내다봤습니다. 21일은 비교적 한산합니다. 오스트리아 브레너 고속도로와 스키장 길도 막힐 전망입니다.",
+      "interp": "차로 이동한다면 <b>23일 낮 시간</b>은 피하세요. 개학을 앞둔 <b>1월 6일</b>에도 귀경 차량이 몰립니다.",
+      "source": "ADAC·아우토 모토 운트 슈포르트",
+      "read": 3,
+      "url": "https://www.adac.de/news/reise-weihnachtsfeiertage-stauprognose-2026/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "ADAC",
+          "explain": "독일 최대 자동차 운전자 단체, 교통 정보와 긴급출동 서비스 제공"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "labor",
+      "head": "폭스바겐 노조, 1월 경고파업 예고",
+      "desc": "금속노조가 폭스바겐 2차 임금협상이 성과 없이 끝나자 1월 초부터 경고파업을 하겠다고 밝혔습니다. 회사는 임금 동결을, 노조는 5% 인상을 요구합니다. 9개 공장이 대상입니다.",
+      "interp": "폭스바겐 공장이나 협력사에서 일한다면 <b>1월 근무 일정</b>을 확인하세요. 새 차 <b>출고 지연</b>도 생길 수 있습니다.",
+      "source": "타게스슈피겔·dpa",
+      "read": 3,
+      "url": "https://www.tagesspiegel.de/wirtschaft/dpa-zweite-verhandlungsrunde-vw-tarifstreit-ig-metall-droht-mit-warnstreiks-ab-januar-16408750.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "경고파업",
+          "explain": "협상 중 몇 시간~하루 짧게 일을 멈춰 압박하는 파업"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "general",
+      "head": "65세 국적회복 논란, 요건은",
+      "desc": "미국 시민권자가 만 65세에 국적회복을 신청했다는 글이 퍼져 건강보험을 노렸다는 비판이 일었습니다. 현행법은 65세 이후 영주 귀국 때 복수국적을 허용합니다. 건보는 별개입니다.",
+      "interp": "국적을 회복해도 <b>건강보험·기초연금</b>은 자동이 아닙니다. 신청 전 <b>체류·소득 요건</b>을 따로 확인하세요.",
+      "source": "헤럴드경제·애틀랜타K뉴스",
+      "read": 3,
+      "url": "https://biz.heraldcorp.com/article/10975916",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "For expats",
+      "terms": [
+        {
+          "term": "국적회복",
+          "explain": "외국 국적 취득으로 잃은 한국 국적을 법무부 허가로 되찾는 제도"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "policy",
+      "head": "1월부터 매매기준율 산정 바뀌어",
+      "desc": "1월부터 환전·송금 환율의 기준인 매매기준율이 장중 전체 평균에서 오후 4시 무렵 거래 평균으로 바뀝니다. 해외 원화 결제를 처리할 한은국제망도 1월 18일 가동을 목표로 합니다.",
+      "interp": "같은 날이라도 <b>고시 환율</b>이 예전과 다를 수 있습니다. 큰돈을 보낼 땐 <b>은행 고시 시각</b>을 확인하세요.",
+      "source": "한국경제·뉴에라코리아",
+      "read": 3,
+      "url": "https://newerakorea.com/news/2026/12/mofe-1c1afe973a0d1925",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "매매기준율",
+          "explain": "은행이 환전·송금 환율을 정할 때 기준으로 삼는 환율"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "health",
+      "head": "외래 연 300회 넘으면 90% 부담",
+      "desc": "1월 1일부터 한 해 외래진료가 300회를 넘으면 301회째부터 진료비 90%를 본인이 냅니다. 지금은 365회가 기준입니다. 아동·임산부·중증장애인 등은 적용에서 빠집니다.",
+      "interp": "한국 체류 중 <b>물리치료·한의원</b>을 자주 다니면 횟수가 쌓입니다. 건강보험 앱에서 <b>진료 내역</b>을 확인하세요.",
+      "source": "뉴시스·SBS Biz",
+      "read": 3,
+      "url": "https://www.newsis.com/view/NISX20260225_0003526450",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "general",
+      "head": "EU 22차 대러 제재, 2029년까지",
+      "desc": "EU가 17일 22차 대러 제재를 정식 채택하고 경제 제재를 2029년 말까지 늘렸습니다. 우회에 쓰인 가상자산·결제 플랫폼 19곳과 거래가 금지됐고 러시아 선수 경기도 막힙니다.",
+      "interp": "러시아와 연결된 <b>해외 거래소·결제앱</b>을 쓴다면 이용 가능 여부를 확인하세요. 돈이 <b>묶일 수 있습니다</b>.",
+      "source": "EU 이웃국 뉴스·아르미인폼",
+      "read": 3,
+      "url": "https://euneighbourseast.eu/news/latest-news/eu-adopts-22nd-package-of-sanctions-to-further-increase-pressure-on-russia-on-several-fronts/",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "stocks",
+      "head": "독일 증시 24·25·31일 휴장",
+      "desc": "프랑크푸르트 증권거래소와 전자거래 시스템 제트라가 24·25일과 31일 문을 닫습니다. 올해 마지막 거래일은 30일 수요일입니다. 이날 거래 시간은 거래소가 따로 공지합니다.",
+      "interp": "연말 <b>손실 정리 매도</b>나 적립식 매수일이 휴장일이면 밀립니다. 올해 안에 할 주문은 <b>30일 전</b>에 마치세요.",
+      "source": "악티엔체크·모닝스타",
+      "read": 3,
+      "url": "https://aktiencheck.de/artikel/boerse-weihnachten-silvester-2026-handelszeiten-feiertage",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "제트라",
+          "explain": "독일거래소가 운영하는 전자 주식 거래 시스템"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "general",
+      "head": "성탄 주 미국 폭풍, 항공 차질 우려",
+      "desc": "성탄 주간 미국 중부에서 동부로 비·눈 폭풍이 지나가 항공 차질이 우려됩니다. 23일 중부에 눈, 24일엔 동북부까지 비와 뇌우가 예보됐습니다. 수수료 면제 항공사는 없습니다.",
+      "interp": "23~24일 비행기를 탄다면 <b>항공사 앱 알림</b>을 켜 두세요. <b>변경 수수료 면제</b>가 뜨면 일정 조정을 검토하세요.",
+      "source": "에어라인긱스·ABC 계열사",
+      "read": 3,
+      "url": "https://airlinegeeks.com/2026/12/18/powerful-storms-threaten-christmas-week-travel/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "immigration",
+      "head": "시민권 신청서 새 양식, 1월 19일부터",
+      "desc": "미국 이민국이 17일 시민권 신청서(N-400) 새 판을 냈습니다. 1월 19일부터 새 양식만 받고 옛 양식은 반려합니다. 최근 5년 SNS 계정과 가족 정보를 더 적어야 합니다.",
+      "interp": "신청을 준비 중이라면 양식의 <b>판 날짜(01/30/26)</b>를 확인하세요. 써 온 <b>SNS 계정 목록</b>도 미리 정리하세요.",
+      "source": "미국 이민국·EIG 법률사무소",
+      "read": 3,
+      "url": "https://eiglaw.com/uscis-issues-new-form-n-400-for-naturalization-for-2027/",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "N-400",
+          "explain": "미국 시민권(귀화)을 신청할 때 내는 이민국 양식"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "stocks",
+      "head": "이번 주 PCE 물가, 24일 조기 폐장",
+      "desc": "미국 증시는 23일 수요일 연준이 중시하는 11월 PCE 물가를 확인합니다. 24일 성탄 전날은 일찍 닫고 25일은 쉽니다. 거래일이 짧아 작은 소식에도 크게 출렁일 수 있습니다.",
+      "interp": "물가가 예상보다 높으면 <b>추가 금리 인상</b> 우려가 커집니다. 연휴 전 <b>주문 마감 시간</b>을 확인하세요.",
+      "source": "CNBC·스톡트윗츠",
+      "read": 3,
+      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "PCE",
+          "explain": "미국 개인소비지출 물가지수, 연준이 가장 중시하는 물가 지표"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "stocks",
+      "head": "나이키 매출 11%↓, 중화권 29%↓",
+      "desc": "나이키의 9~11월 분기 매출이 110억 달러로 1년 전보다 11% 줄었습니다. 중화권 매출은 29% 급감했고 주당순이익도 예상을 밑돌았습니다. 주가는 올해 절반가량 빠졌습니다.",
+      "interp": "<b>중국 소비 부진</b>이 미국 소비재 기업 실적을 누르고 있습니다. 보유 중이라면 <b>다음 분기 전망</b>을 확인하세요.",
+      "source": "스톡애널리시스·스톡트윗츠",
+      "read": 3,
+      "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "주당순이익",
+          "explain": "회사 순이익을 주식 수로 나눈 값, 주식 한 주가 번 돈"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "general",
+      "head": "홋카이도 7.4 지진, 후발지진 주의",
+      "desc": "18일 밤 홋카이도 동쪽 앞바다에서 규모 7.4 지진이 나 네무로에서 진도 5강이 관측됐습니다. 일본 기상청은 19일 후발지진 주의정보를 냈고 7개 도·현이 일주일 경계 중입니다.",
+      "interp": "홋카이도·도호쿠 여행 중이라면 <b>숙소 대피 경로</b>를 확인하세요. 외교부 <b>해외안전여행</b> 공지도 챙기세요.",
+      "source": "일본 기상청·NHK",
+      "read": 3,
+      "url": "https://www.jma.go.jp/jma/press/2612/19d/kaisetsu202612191600.pdf",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "후발지진 주의정보",
+          "explain": "큰 지진 뒤 더 큰 지진 가능성이 높아졌을 때 일본 기상청이 내는 경계 정보"
+        },
+        {
+          "term": "진도",
+          "explain": "일본식 흔들림 세기 단계, 0부터 7까지"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    }
+  ],
+  "held": []
+}
