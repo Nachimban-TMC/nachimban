@@ -1,0 +1,637 @@
+{
+  "number": 134,
+  "date": "2026-12-22",
+  "published": [
+    {
+      "region": "de",
+      "category": "general",
+      "head": "메르츠, AfD 금지 작업반 거부",
+      "desc": "메르츠 총리가 독일대안당(AfD) 금지를 검토할 연방·주 공동 작업반을 만들지 않겠다고 했습니다. 연방참사원에서 12개 주가 찬성한 요구입니다. 주들이 직접 나서라는 입장입니다.",
+      "interp": "당장 바뀌는 <b>체류·이민 규정은 없습니다</b>. 정당 금지는 <b>연방헌법재판소</b>만 결정할 수 있어 오래 걸리는 절차입니다.",
+      "source": "타게스슈피겔·dpa",
+      "read": 3,
+      "url": "https://www.tagesspiegel.de/politik/dpa-streit-uber-afd-verbot-merz-erteilt-bund-lander-arbeitsgruppe-zur-afd-eine-absage-16442685.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "연방참사원",
+          "explain": "독일 16개 주 정부 대표가 모여 연방 법안을 심의하는 기관"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "24일 마트 14시 마감, 사흘 휴무",
+      "desc": "24일 독일 마트는 늦어도 오후 2시에 닫습니다. 레베는 대부분 오후 1시쯤, 알디쥐트는 지역에 따라 1시 반이나 2시입니다. 25~27일은 쉬고 28일 월요일에 다시 엽니다.",
+      "interp": "장보기는 <b>23일까지</b> 마치면 편합니다. 지점마다 시간이 다르니 <b>매장 찾기 페이지</b>에서 마감 시각을 확인하세요.",
+      "source": "뉴스타임·엠에스악투엘",
+      "read": 2,
+      "url": "https://newstime.joyn.de/themen/feiertage/oeffnungszeiten-heiligabend2026-aldi-rewe-lidl-einkaufen-234380",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "visa",
+      "head": "블루카드 연봉 기준, 5만3100유로",
+      "desc": "1월 1일부터 EU 블루카드 최저 연봉이 5만700유로에서 5만3100유로로 오릅니다. 인력 부족 직종과 최근 졸업자는 약 4만8109유로입니다. 관청 결정일 기준입니다.",
+      "interp": "심사가 해를 넘기면 <b>새 기준</b>이 적용될 수 있습니다. 연봉이 경계선이면 <b>회사 인사팀·외국인청</b>에 미리 확인하세요.",
+      "source": "더로컬·독일 외무부",
+      "read": 3,
+      "url": "https://www.thelocal.de/20261214/the-planned-changes-to-immigration-and-citizenship-in-germany-in-2027",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "블루카드",
+          "explain": "대졸 이상 전문인력에게 주는 유럽연합 취업 체류허가"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "코코넛 판단 모찌 회수, 색소 문제",
+      "desc": "아스로파의 코코넛·판단맛 모찌 180g이 회수됩니다. 허용되지 않은 보존료와 색소 E102·E133이 나왔습니다. 품번 51423, 유통기한 2027년 10월 10일 제품입니다.",
+      "interp": "아시아 식품점에서 산 모찌의 <b>품번과 유통기한</b>을 확인하세요. 산 곳에 가져가면 <b>영수증 없이도 환불</b>받을 수 있습니다.",
+      "source": "프로둑트바르눙·루르나흐리히텐",
+      "read": 2,
+      "url": "https://www.produktwarnung.eu/2026/12/18/rueckruf-unzulaessige-lebensmittelzusatzstoffe-in-gefuellten-reiskuchen-mochi/10105188",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "판단",
+          "explain": "동남아 디저트에 향과 초록색을 내는 데 쓰는 열대 식물 잎"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "health",
+      "head": "약값 부담금 면제, 새해 다시 신청",
+      "desc": "공보험 본인부담금 면제는 해마다 새로 신청해야 합니다. 한 해 부담금이 가구 총소득의 2%, 중증 만성질환자는 1%를 넘으면 면제됩니다. 1월 인상으로 한도에 더 빨리 닿습니다.",
+      "interp": "올해 면제증은 <b>내년에 쓸 수 없습니다</b>. 1월부터 <b>약국·병원 영수증</b>을 모으고 보험사에 신청 방법을 문의하세요.",
+      "source": "뷔르거겔트·크랑켄카세귄스티거",
+      "read": 3,
+      "url": "https://www.buerger-geld.org/finanzen/zuzahlungen/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "본인부담금",
+          "explain": "보험이 되는 약·입원에서 환자가 직접 내는 몫"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "general",
+      "head": "대법원장 탄핵심판, 29일 첫 기일",
+      "desc": "헌법재판소가 조희대 대법원장 탄핵심판의 첫 준비기일을 29일 오후 3시로 잡았습니다. 대법원장 측은 21일 답변서를 내고 각하를 요청했습니다. 직무는 결정 때까지 멈춥니다.",
+      "interp": "일반 재판과 <b>영사 민원은 이와 별개</b>입니다. 한국에 진행 중인 소송이 있다면 <b>담당 재판부 일정</b>을 따로 확인하세요.",
+      "source": "파이낸셜뉴스·헤럴드경제",
+      "read": 3,
+      "url": "https://www.fnnews.com/news/202612221025403458",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "각하",
+          "explain": "요건을 갖추지 못했다며 내용을 따지지 않고 끝내는 결정"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "health",
+      "head": "해외 3개월 체류, 실손 미리 중지",
+      "desc": "1월 1일부터 해외에 3개월 이상 머무는 실손보험 가입자는 보험료 납입을 미리 멈출 수 있습니다. 가입 1개월이 지나야 합니다. 중지 중엔 잠시 귀국해 치료받아도 보장이 없습니다.",
+      "interp": "귀국하면 <b>1개월 안에 재개 신청</b>을 해야 합니다. 한국 병원을 자주 간다면 <b>중지가 유리한지</b> 먼저 따져 보세요.",
+      "source": "이투데이·뉴스1",
+      "read": 3,
+      "url": "https://www.etoday.co.kr/news/view/2663867",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "For expats",
+      "terms": [
+        {
+          "term": "실손보험",
+          "explain": "병원비 중 환자가 실제 낸 돈을 돌려주는 민간 보험"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "policy",
+      "head": "재외국민 등본, 가까운 공관서 발급",
+      "desc": "재외국민등록부 등본을 관할이 아닌 재외공관에서도 직접 받을 수 있게 됐습니다. 전에는 등록한 공관에 가야 했습니다. 인사혁신처가 21일 이 개선을 적극행정 우수사례로 시상했습니다.",
+      "interp": "가기 전에 해당 공관의 <b>예약 여부와 필요 서류</b>를 확인하세요. 먼 관할 대신 <b>가까운 공관</b>을 고를 수 있습니다.",
+      "source": "아시아투데이·법률저널",
+      "read": 2,
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008843",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "재외국민등록부",
+          "explain": "해외에 90일 넘게 사는 국민이 공관에 신고한 기록"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "health",
+      "head": "피부양자, 해외소득 신고 법안 발의",
+      "desc": "건강보험 피부양자 심사에 해외 소득과 재산을 넣는 법안이 14일 발의됐습니다. 신고나 자료 제출을 따르지 않으면 자격을 잃을 수 있습니다. 아직 국회 심사 전이라 확정은 아닙니다.",
+      "interp": "한국 가족 밑에 <b>피부양자로 올라 있는 해외 거주자</b>와 관련 있습니다. 지금 할 일은 없고 <b>통과 여부</b>를 지켜보세요.",
+      "source": "치과신문·파이낸셜뉴스",
+      "read": 3,
+      "url": "https://www.dentalnews.or.kr/news/article.html?no=49061",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "피부양자",
+          "explain": "직장가입자 가족으로 올라 보험료를 따로 내지 않는 사람"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "stocks",
+      "head": "코스피 2.7%↑, 환율은 1332원대",
+      "desc": "21일 코스피가 2.72% 오른 5290.34에 마감했습니다. 기관이 1조 원 넘게 사들였습니다. 원·달러 환율은 5.7원 내린 1332.4원으로 사흘째 하락했습니다.",
+      "interp": "원화가 강해지면 <b>한국으로 보내는 달러</b>의 원화 가치는 줄어듭니다. 송금 전 <b>실제 적용 환율과 수수료</b>를 비교하세요.",
+      "source": "한국경제TV·이투데이",
+      "read": 2,
+      "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210188",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "general",
+      "head": "바르셀로나 공항 검색 줄 최대 2시간",
+      "desc": "바르셀로나 공항 보안검색 파업이 21일 다시 시작돼 한때 최대 2시간 줄을 섰습니다. 24일까지 매일 이어집니다. 합의가 없으면 31일과 1월 1·5·6·7일에도 파업합니다.",
+      "interp": "이 공항에서 출발하면 <b>평소보다 일찍</b> 가세요. 보안검색 지연으로 비행기를 놓치면 <b>항공사 보상</b>은 받기 어렵습니다.",
+      "source": "더로컬 스페인·올리브프레스",
+      "read": 3,
+      "url": "https://www.thelocal.es/20261221/hour-long-queues-at-spains-barcelona-airport-due-to-security-strike",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "policy",
+      "head": "EU 밖 은행 영업 제한, 1월 11일부터",
+      "desc": "1월 11일부터 EU 밖 은행이 EU 거주자에게 예금 영업을 하려면 원칙적으로 EU 인가 지점이 필요합니다. 개인의 계좌 보유는 합법이고 올해 7월 11일 전 계약은 보호됩니다.",
+      "interp": "한국 은행의 대응은 <b>확인되지 않았습니다</b>. 새 계좌를 열 계획이라면 <b>해외 거주자도 가능한지</b> 은행에 문의하세요.",
+      "source": "리게이션타임스·아이엠아이데일리",
+      "read": 3,
+      "url": "https://thelegationtimes.com/en/crd6-article-21c-non-eu-banks-need-eu-branch-2027-20260828-1589/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "invest",
+      "head": "임페리얼, 네 번째 인수안도 거절",
+      "desc": "영국 담배회사 임페리얼브랜즈가 21일 알트리아와 일본담배산업의 네 번째 인수안을 거절했습니다. 약 290억 파운드 규모입니다. 회사는 값이 낮다고 했고 주가는 4.7% 내렸습니다.",
+      "interp": "인수 기대로 오른 주식은 <b>협상이 깨지면 급락</b>할 수 있습니다. 보유 중이라면 <b>회사 공시</b>로 진행 상황을 확인하세요.",
+      "source": "재팬타임스·파이낸첸넷",
+      "read": 3,
+      "url": "https://www.japantimes.co.jp/business/2026/12/22/companies/imperial-rejects-jt-fourth-takeover-offer/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "general",
+      "head": "시애틀 폭설, 35만 가구 정전",
+      "desc": "20일 밤 시애틀 일대 폭설로 21일 오후에도 약 35만 가구가 정전입니다. 시애틀 공항은 이틀간 400편 넘게 결항했습니다. 활주로는 다시 열렸지만 전기 복구 시점은 미정입니다.",
+      "interp": "시애틀을 거치는 여행이면 <b>항공편 상태</b>부터 확인하세요. 24일엔 <b>동부에도 비바람</b>이 예보돼 지연될 수 있습니다.",
+      "source": "AP통신·시애틀타임스",
+      "read": 3,
+      "url": "https://www.ksat.com/news/national/2026/12/21/heavy-pacific-northwest-snow-snarls-christmas-travel-knocks-out-power-for-hundreds-of-thousands/",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "health",
+      "head": "오바마케어, 오늘 지나면 2월 시작",
+      "desc": "연방 건강보험 사이트에서 1월 1일부터 보장받으려면 오늘 22일까지 가입해야 합니다. 이후 1월 31일까지 가입하면 2월 1일에 시작됩니다. 자체 사이트가 있는 주는 다릅니다.",
+      "interp": "기존 가입자는 <b>자동 갱신</b>될 수 있으니 <b>새 보험료</b>를 확인하세요. 캘리포니아·뉴욕 등은 주 사이트 일정을 보세요.",
+      "source": "헬스케어인사이더·오바마케어팩츠",
+      "read": 2,
+      "url": "https://healthcareinsider.com/healthcare-gov-deadline-extended-2027",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "연방 건강보험 사이트",
+          "explain": "개인이 오바마케어 보험을 비교하고 가입하는 정부 누리집"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "policy",
+      "head": "AI칩 중국 수출 제한법, 의회 통과",
+      "desc": "미국 하원이 21일 반도체 수출통제 현대화법을 331 대 0으로 통과시켰습니다. 최상급 AI칩은 중국 내 기업에 팔 수 없게 됩니다. 상원도 통과해 대통령 서명만 남았습니다.",
+      "interp": "중국에 공장을 둔 <b>삼성전자·SK하이닉스</b> 영향은 아직 불확실합니다. 관련 주식이 있다면 <b>서명 여부</b>를 확인하세요.",
+      "source": "ABC뉴스·지디넷코리아",
+      "read": 3,
+      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "수출통제",
+          "explain": "안보를 이유로 특정 기술·제품의 해외 판매를 막는 제도"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "stocks",
+      "head": "나스닥100 종목 교체, GM 7%대↑",
+      "desc": "21일부터 나스닥100 지수에 GM·힐튼·앤스로픽 등 5곳이 들어가고 5곳이 빠졌습니다. GM은 이날 7.4% 올랐습니다. S&P500은 0.66% 올라 나흘째 상승했습니다.",
+      "interp": "나스닥100 <b>지수펀드</b>를 가졌다면 구성 종목이 자동으로 바뀝니다. 따로 할 일은 없고 <b>종목 비중</b>만 살펴보세요.",
+      "source": "스톡타이탄·스윙폴리오",
+      "read": 3,
+      "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "나스닥100",
+          "explain": "나스닥 상장사 중 금융을 뺀 대형주 100곳을 모은 지수"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "general",
+      "head": "홋카이도 열차, 26일까지 취소 무료",
+      "desc": "JR홋카이도가 26일까지 탈 열차표의 취소·변경 수수료를 받지 않습니다. 18일 규모 7.4 지진 뒤 후발지진 주의정보가 나온 데 따른 조치입니다. 확인된 한국인 피해는 없습니다.",
+      "interp": "일정을 바꾸려면 <b>표를 산 곳</b>에서 환불 조건을 확인하세요. 바닷가 숙소에 묵는다면 <b>대피 장소</b>를 미리 봐 두세요.",
+      "source": "네이트뉴스·한국경제",
+      "read": 3,
+      "url": "https://m.news.nate.com/view/20261221n34549",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "후발지진 주의정보",
+          "explain": "큰 지진 뒤 더 큰 지진에 일주일간 대비하라는 일본의 안내"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "immigration",
+      "head": "영국 영주권 10년, 1월 27일 시행",
+      "desc": "영국 숙련노동 비자의 영주권 대기가 1월 27일부터 5년에서 10년으로 늘어납니다. 연봉 5만271파운드 이상과 일부 보건·교육직은 5년입니다. 그 전 신청분은 현행대로입니다.",
+      "interp": "5년을 이미 채웠다면 <b>27일 전 신청</b>을 검토하세요. 지금 비자 기간 안에 채우는 사람은 <b>경과 규정</b>도 확인하세요.",
+      "source": "렉솔로지·데이비드슨모리스",
+      "read": 3,
+      "url": "https://www.davidsonmorris.com/uk-earned-settlement-update-new-rules-from-january-2027/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "숙련노동 비자",
+          "explain": "영국 회사가 후원하는 외국인 전문인력용 취업비자"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "travel",
+      "head": "아일랜드서 영국행, ETA 꼭 받아야",
+      "desc": "1월 5일부터 아일랜드에서 영국으로 갈 때 필요한 ETA가 없으면 자동 입국 허가를 받지 못합니다. 육로로 북아일랜드에 들어가도 같습니다. 아일랜드 합법 거주자는 예외가 있습니다.",
+      "interp": "더블린과 벨파스트를 함께 여행한다면 <b>출발 전 ETA</b>를 받으세요. 수수료는 20파운드이며 <b>공식 앱</b>에서 신청합니다.",
+      "source": "가스코츠 법률사무소·딥어라이벌",
+      "read": 3,
+      "url": "https://garthcoates.com/no-deemed-leave-from-5-january-2027-for-arrivals-from-ireland-without-a-required-eta/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "ETA",
+          "explain": "비자 없이 영국에 가는 사람이 미리 받는 전자여행허가"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    }
+  ],
+  "held": []
+}
