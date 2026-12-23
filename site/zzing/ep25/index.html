@@ -1,0 +1,117 @@
+<!doctype html><html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>찡곰툰 업로드 · EP25</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-font-smoothing:antialiased}
+:root{
+  --kr:"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --paper:#F0DDC6; --ink:#2A2119; --soft:#6B5B49; --faint:#9C8B76;
+  --line:#D8C4A8; --panel:#F7EEE0; --bg:#FBF6EE;
+}
+body{font-family:var(--kr);color:var(--ink);background:var(--bg);line-height:1.6;
+  max-width:660px;margin:0 auto;padding:20px 16px 70px}
+.hd{border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:6px}
+.hd h1{font-size:23px;font-weight:800;letter-spacing:-.02em}
+.hd .sub{color:var(--faint);font-size:13px;margin-top:3px}
+h2{font-size:15px;font-weight:800;margin:28px 0 5px}
+.note{font-size:13px;color:var(--soft);margin-bottom:11px}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.grid a{display:block;position:relative;text-decoration:none}
+.grid img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--paper);
+  border:1px solid var(--line);border-radius:5px;display:block}
+.grid a.fallback{display:flex;align-items:center;justify-content:center;
+  aspect-ratio:4/5;background:var(--paper);border:1px dashed var(--line);border-radius:5px}
+.grid .fb{font-size:12px;font-weight:700;color:var(--soft);text-align:center;line-height:1.5}
+.grid .i{position:absolute;top:5px;left:5px;background:rgba(42,33,25,.85);color:#fff;
+  font-size:11px;font-weight:700;padding:2px 7px;border-radius:99px}
+.cap{background:var(--panel);border:1px solid var(--line);border-radius:8px;
+  padding:14px;font-size:14px;white-space:pre-wrap;word-break:break-word;margin-top:8px}
+button{font-family:inherit;font-size:14px;font-weight:700;border:0;border-radius:99px;
+  background:var(--ink);color:var(--bg);padding:11px 18px;margin-top:10px;cursor:pointer}
+button:active{opacity:.7}
+.tip{font-size:12px;color:var(--faint);margin-top:10px}
+.ep{margin-top:34px;padding-top:16px;border-top:1px solid var(--line)}
+.ep h3{font-size:14px;font-weight:800;margin-bottom:8px}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#141210;--panel:#1e1b18;--line:#3a332c;--ink:#EFE7DA;--soft:#B5A794;--faint:#8B7F6E}
+}
+</style></head><body>
+
+<div class="hd">
+  <h1>찡곰툰 업로드</h1>
+  <div class="sub">EP25 · 아니 벌써? · 14컷 (4:5)</div>
+</div>
+
+<h2>컷 이미지</h2>
+<div class="note">이미지를 <b>길게 눌러 저장</b>하거나 아래 <b>전체 한번에 저장</b> 버튼을 누르세요. 번호 순서대로 저장하면 캐러셀 순서가 맞습니다.</div>
+<div class="grid" id="grid"></div>
+<button id="all" onclick="saveAll(this)">전체 한번에 저장</button>
+
+<h2>캡션</h2>
+<div class="cap" id="cap"></div>
+<button onclick="cp(CAP,this)">캡션 복사</button>
+
+<h2>첫 댓글용 해시태그</h2>
+<div class="cap" id="tag"></div>
+<button onclick="cp(TAG,this)">해시태그 복사</button>
+
+<p class="tip">에피소드가 추가되면 이 페이지가 갱신됩니다. · <a href="../" style="color:inherit">최신 편</a> · <a href="../ep23/" style="color:inherit">EP23</a> · <a href="../ep22/" style="color:inherit">EP22</a> · <a href="../ep21/" style="color:inherit">EP21</a> · <a href="../ep20/" style="color:inherit">EP20</a> · <a href="../ep19/" style="color:inherit">EP19</a> · <a href="../ep18/" style="color:inherit">EP18</a> · <a href="../ep17/" style="color:inherit">EP17</a> · <a href="../ep16/" style="color:inherit">EP16</a> · <a href="../ep15/" style="color:inherit">EP15</a> · <a href="../ep14/" style="color:inherit">EP14</a> · <a href="../ep13/" style="color:inherit">EP13</a></p>
+
+<script>
+var BASE="https://d8j0ntlcm91z4.cloudfront.net/user_3GECC5TtJ9AV8a30xaCCexmEilq/";
+var CUTS=[
+ ["hf_20261209_154112_234fa133-6fff-4b9a-8d90-6f25188e6d97.png", "제목"],
+ ["hf_20261209_154606_dffb4bb4-b1d2-4d58-a2e0-31acb006d31c.png", "예정일 2주 전 검진"],
+ ["hf_20261209_154615_43835e80-b0b5-483d-957e-aadb1ab0fd81.png", "한참 걸리겠다"],
+ ["hf_20261209_154833_7bf47b6e-06cf-46cb-a405-7c826bc67a8d.png", "걷기 프로젝트"],
+ ["hf_20261209_160858_eff91343-94ae-4fad-a8f0-253a92069e3f.png", "크리스마스 아울렛"],
+ ["hf_20261209_160904_711b573b-6faf-4718-bc9a-d024d07a344a.png", "쇼핑백 3연타"],
+ ["hf_20261209_164823_52bc31e5-f0ff-44be-a70d-085cb9433d24.png", "각자 친구"],
+ ["hf_20261209_164303_973fb1b3-d19e-47e0-b7e6-4d6c61bb113e.png", "이때까지만 해도"],
+ ["hf_20261209_164313_7c05c8c3-0a56-402e-b34c-0d77926aabc9.png", "블랙아웃"],
+ ["hf_20261209_234931_8a1dff7b-fa58-4a6f-befc-5410f8d9baf5.png", "실눈"],
+ ["/zzing/ep25/EP25_11.png", "눈 뜸"],
+ ["hf_20261209_234941_60ed5996-1e8d-44c0-b1e2-132039798141.png", "두리번"],
+ ["hf_20261210_042305_077ccbe0-5477-45f3-9dff-00a7fb4d2c73.png", "진통"],
+ ["hf_20261210_021024_b21ebec4-1f98-4d86-8af2-5b87b3731fef.png", "화들짝"]
+];
+var g=document.getElementById('grid');
+function U(f){return f.indexOf('/')>=0?f:BASE+f;}
+CUTS.forEach(function(c,i){
+  var n=String(i+1).padStart(2,'0');
+  var a=document.createElement('a');
+  a.href=U(c[0]); a.target="_blank"; a.rel="noopener";
+  a.setAttribute('download','EP25_'+n+'.png');
+  a.innerHTML='<span class="i">'+n+'</span><img src="'+U(c[0])+'" alt="'+c[1]+'" onerror="this.style.display=\'none\';this.parentNode.classList.add(\'fallback\');this.parentNode.insertAdjacentHTML(\'beforeend\',\'<span class=&quot;fb&quot;>'+c[1]+'<br>열기 →</span>\')">';
+  g.appendChild(a);
+});
+
+var CAP="출산 예정일 2주 전 검진에서 들은 말\n\"아기가 아직 안 내려왔네요\"\n한참 걸리겠다는 말에 살짝 시무룩해진 와이프 😢\n\n걷는 게 도움이 된다길래 바로 걷기 프로젝트 시작! 💪\n크리스마스로 반짝반짝 꾸며진 아울렛을 구경하면서 정말 엄청 돌아다녔어요 🎄\n(근데 쇼핑백은 왜 제 손에만 늘어나는 걸까요...)\n\n개운하게 걷고 각자 친구 만나고 들어와서\n\"내일은 어디로 걸으러 갈까?\" 하다가 스르르 잠들었는데...\n\n다음 날 아침\n\"오빠... 일어나봐\"\n\"나 진통이 오나봐\"\n\n네?? 한참 걸린다면서요???\n그날이 예정일 9일 전이었습니다 😳\n\n다음 편에 계속...\n\n#임신툰 #부부툰 #출산일기 #막달 #예비아빠";
+var TAG="#임신 #임산부 #출산임박 #진통 #걷기운동 #슉슉이 #곰과물개 #donyfilm #손그림웹툰 #그림일기";
+document.getElementById('cap').textContent=CAP;
+document.getElementById('tag').textContent=TAG;
+
+var EP='EP25', FILES=null;
+async function saveAll(b){
+  if(!FILES){ // 1단계: 다 받아두기 (아이폰은 공유창을 바로 띄워야 해서 미리 받는다)
+    b.disabled=true; var done=0;
+    FILES=await Promise.all(CUTS.map(function(c,i){
+      return fetch(U(c[0])).then(function(r){return r.blob();}).then(function(bl){
+        b.textContent='받는 중 '+(++done)+'/'+CUTS.length;
+        return new File([bl],EP+'_'+String(i+1).padStart(2,'0')+'.png',{type:'image/png'});});
+    }));
+    b.disabled=false;
+  }
+  if(navigator.canShare&&navigator.canShare({files:FILES})){
+    b.textContent='눌러서 사진에 저장';
+    if(b.dataset.ready){ try{await navigator.share({files:FILES});}catch(e){} }
+    b.dataset.ready=1; return;
+  }
+  // 컴퓨터: 한 장씩 연속 다운로드
+  for(var f of FILES){var a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click();await new Promise(function(r){setTimeout(r,300);});}
+  b.textContent='저장 완료 ✓';
+}
+function cp(t,b){navigator.clipboard.writeText(t).then(function(){
+  var o=b.textContent;b.textContent='복사됨 ✓';setTimeout(function(){b.textContent=o},1500);});}
+</script></body></html>
