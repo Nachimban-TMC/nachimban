@@ -1,0 +1,617 @@
+{
+  "number": 136,
+  "date": "2026-12-24",
+  "published": [
+    {
+      "region": "de",
+      "category": "general",
+      "head": "알프스 폭우·폭설, 26일 아침까지 경보",
+      "desc": "독일기상청이 24일 0시부터 바이에른 알프스에 악천후 경보를 냈습니다. 26일 아침까지 산지에 최대 140mm 비, 고지대엔 1m 가까운 눈이 예상됩니다. 평지는 온화합니다.",
+      "interp": "가르미슈나 베르히테스가덴에 간다면 <b>강 주변과 산길</b>을 피하세요. 출발 전 기상청 경보 앱에서 지역별 단계를 확인하면 좋습니다.",
+      "source": "베를리너 차이퉁",
+      "read": 3,
+      "url": "https://www.berliner-zeitung.de/article/115-kmh-bis-zu-140-liter-regen-und-ein-meter-schnee-hier-wird-es-ab-mitternacht-gefaehrlich-10732137",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "health",
+      "head": "1월부터 입원비 부담 하루 15유로",
+      "desc": "1월 1일부터 공보험 성인의 입원 부담금이 하루 10유로에서 15유로로 오릅니다. 한 해 최대 28일, 420유로까지 냅니다. 물리치료도 처방전당 부담금이 15유로로 오릅니다.",
+      "interp": "한 해 부담금이 소득의 2%를 넘으면 <b>면제 신청</b>이 됩니다. 만성질환자는 1%입니다. 병원비 영수증을 1월부터 모아 두세요.",
+      "source": "크랑켄카센인포",
+      "read": 3,
+      "url": "https://www.krankenkasseninfo.de/ratgeber/gkv-reform/zuzahlungen/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "labor",
+      "head": "최저임금 14.60유로, 새해 첫날부터",
+      "desc": "1월 1일부터 법정 최저임금이 시간당 13.90유로에서 14.60유로로 오릅니다. 미니잡 월 한도도 633유로가 됩니다. 최저임금 미니잡은 월 약 43시간까지 일할 수 있습니다.",
+      "interp": "1월 급여명세서에서 <b>시급이 바뀌었는지</b> 확인하세요. 미니잡이라면 새 시급으로 한도를 넘지 않는지 근무시간을 다시 계산해 보세요.",
+      "source": "독일상공회의소",
+      "read": 3,
+      "url": "https://www.dihk.de/de/serviceportal/fuer-gewerbetreibende-unternehmer/recht-regeln-und-sicherheit/mindestlohn-und-minijobs-lohnabrechnung-ab-januar-anpassen--194616",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "미니잡",
+          "explain": "월 소득 한도 안에서 세금·보험 부담을 줄여 주는 소액 일자리"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "새해 폭죽, 29일부터 사흘만 판매",
+      "desc": "올해 폭죽 매장 판매는 29일 화요일부터 31일까지입니다. 로켓과 폭음탄은 18세 이상만 삽니다. 개인은 31일과 1월 1일에만 터뜨릴 수 있고, 더 엄격한 도시도 있습니다.",
+      "interp": "사기 전에 <b>우리 동네 금지구역</b>을 시청 누리집에서 확인하세요. 인증 없는 불법 폭죽은 최대 5만 유로 벌금이나 징역을 받을 수 있습니다.",
+      "source": "크라이스보테",
+      "read": 3,
+      "url": "http://www.kreisbote.de/ratgeber/verbraucher/feuerwerksverkauf-silvester-2026-verkaufsstart-regeln-verbote-zr-94649978.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "터키식 헤이즐넛 크림, 땅콩 미표시 회수",
+      "desc": "뎀카의 외렘 헤이즐넛 크림 220g이 독일 전역에서 회수됩니다. 땅콩이 들었는데 표시가 빠졌습니다. 뚜껑의 유통기한이 2027년 5월 20일이나 4월 3일인 제품이 대상입니다.",
+      "interp": "<b>땅콩 알레르기</b>가 있다면 절대 먹지 마세요. 영수증 없이도 산 가게에서 환불됩니다. 먹고 숨쉬기 힘들면 바로 112에 전화하세요.",
+      "source": "푸드모니터",
+      "read": 2,
+      "url": "https://www.food-monitor.de/2026/12/rueckruf-yoerem-haselnusscreme-erdnuss/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "general",
+      "head": "공공기관 174곳, 지방 이전 확정",
+      "desc": "정부가 23일 수도권 공공기관 174곳의 지방 이전을 확정했습니다. 한국은행은 세종, 코트라와 코이카는 부산, 농협중앙회는 전북으로 갑니다. 내년 하반기부터 차례로 옮깁니다.",
+      "interp": "당장 창구가 바뀌지는 않습니다. 코트라나 코이카를 직접 찾아갈 일이 있다면 <b>내년 하반기부터 바뀐 주소</b>를 먼저 확인하세요.",
+      "source": "재외동포신문",
+      "read": 3,
+      "url": "https://www.dongponews.net/news/articleView.html?idxno=62479",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "코이카",
+          "explain": "개발도상국 원조를 맡는 한국국제협력단"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "policy",
+      "head": "해외서도 정부24로 국내 주소 변경",
+      "desc": "행정안전부가 23일부터 해외체류신고자의 국내 주소 변경을 정부24에서 받습니다. 지금까지는 직접 귀국하거나 국내 대리인에게 위임장을 보내야 했습니다. 유학생과 주재원도 됩니다.",
+      "interp": "한국 주소지 가족이 이사했다면 <b>정부24에서 변경</b>하세요. 신고 없이 출국해 거주불명자가 된 분도 재등록을 따로 신청하지 않아도 됩니다.",
+      "source": "아시아경제",
+      "read": 3,
+      "url": "https://view.asiae.co.kr/article/2026122210384729706",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "For expats",
+      "terms": [
+        {
+          "term": "해외체류신고",
+          "explain": "90일 넘게 해외에 머물 때 국내 주소를 정해 두는 주민등록 신고"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "welfare",
+      "head": "내년생 첫째부터 출산지원금 1000만원",
+      "desc": "정부가 22일 내년 1월 출생아부터 첫째 1000만원, 둘째 1200만원, 셋째 이상 1500만원을 준다고 밝혔습니다. 7월 시행 예정이며 상반기 출생아는 하반기에 차액을 줍니다.",
+      "interp": "<b>해외에서 낳은 아이</b>도 받는지는 아직 확인되지 않았습니다. 출산과 귀국을 앞뒀다면 세부 기준이 나온 뒤 주민센터에 문의하세요.",
+      "source": "신아일보",
+      "read": 3,
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098066",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "pension",
+      "head": "기초연금 4월 개편, 국내 5년 거주해야",
+      "desc": "정부가 22일 내년 4월부터 소득 하위 30% 노인의 기초연금을 월 38만원으로 올린다고 밝혔습니다. 같은 달부터 19세 이후 국내에 5년 이상 살지 않았다면 받을 수 없습니다.",
+      "interp": "노후 귀국을 생각한다면 <b>19세 이후 국내 거주기간</b>을 따져 보세요. 자세한 계산은 국민연금공단이나 복지부 상담 129에 문의하세요.",
+      "source": "리드경제·한국NGO신문",
+      "read": 3,
+      "url": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=12112",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "기초연금",
+          "explain": "소득이 적은 65세 이상에게 세금으로 주는 연금"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "policy",
+      "head": "내년 동포정책 75개 과제, 3047억원",
+      "desc": "재외동포청이 23일 내년 동포정책 계획안을 논의했습니다. 75개 과제에 17.4% 늘어난 3047억원을 씁니다. 사할린동포 영주귀국 지원은 연 230여 명에서 600명이 됩니다.",
+      "interp": "자녀가 있다면 <b>모국 초청연수와 장학사업</b> 공고를 챙겨 보세요. 아직 계획안 단계이며 재외동포정책위원회 심의를 거쳐 확정됩니다.",
+      "source": "재외동포신문",
+      "read": 3,
+      "url": "https://www.dongponews.net/news/articleView.html?idxno=62485",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "general",
+      "head": "바르셀로나 공항 파업, 성탄엔 중단",
+      "desc": "바르셀로나 공항 보안검색 노사가 22일 밤 잠정 합의해 23·24·31일 파업을 거뒀습니다. 성탄 검색은 정상화될 전망입니다. 30일 조정에서 합의가 확정돼야 완전히 끝납니다.",
+      "interp": "<b>1월 1일과 5~7일</b> 출발이라면 30일 결과를 다시 확인하세요. 합의가 깨지면 파업이 재개될 수 있어 여유 있게 가는 편이 좋습니다.",
+      "source": "올리브프레스",
+      "read": 3,
+      "url": "https://theolivepress.es/spain-news/2026/12/23/barcelona-airport-security-strike-called-off-for-christmas",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "travel",
+      "head": "유럽 입국심사 긴 줄, 성탄에도 그대로",
+      "desc": "유럽 공항·항공 단체들이 입국심사 대기가 여러 공항에서 60~90분, 일부는 3시간을 넘는다고 밝혔습니다. 지문과 얼굴을 등록하는 EES 때문입니다. 연휴 중단 계획은 없습니다.",
+      "interp": "한국에서 오는 가족은 <b>환승 시간을 넉넉히</b> 잡으세요. 독일 등 체류허가 소지자는 등록 대상이 아니니 심사 때 카드를 함께 보여 주세요.",
+      "source": "투스콧츠어브로드",
+      "read": 3,
+      "url": "https://twoscotsabroad.com/ees-christmas-border-queues/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "EES",
+          "explain": "유럽 단기 방문객의 지문과 얼굴을 등록하는 출입국 시스템"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "stocks",
+      "head": "임페리얼 7%↑, 최종 인수가 40파운드",
+      "desc": "알트리아와 일본담배산업이 23일 임페리얼브랜즈 인수가를 주당 40파운드로 올리고 최종안이라 밝혔습니다. 주가는 약 7% 뛰었습니다. 제안 시한은 독일 시간 24일 오후 6시입니다.",
+      "interp": "아직 <b>확정된 인수가 아닙니다</b>. 제안이 무산되면 주가가 크게 되돌아갈 수 있으니, 보유자라면 오늘 저녁 공시를 먼저 확인하세요.",
+      "source": "야후파이낸스",
+      "read": 3,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/altria-japan-tobacco-best-final-182811891.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "general",
+      "head": "미국 성탄 폭풍, 1만여 편 지연",
+      "desc": "23일 미국을 오가는 항공편이 1만 편 넘게 늦고 약 456편이 결항했습니다. 텍사스에선 토네이도로 1명이 숨졌습니다. 뉴저지는 비상사태이고 24일 동부에 비바람이 이어집니다.",
+      "interp": "24일 뉴욕이나 보스턴을 오간다면 <b>항공편 상태</b>부터 확인하세요. 버펄로 등 뉴욕주 북부는 폭설 예보가 있어 운전을 미루는 편이 안전합니다.",
+      "source": "엔비시뉴스",
+      "read": 3,
+      "url": "https://www.nbcnews.com/news/us-news/live-blog/live-updates-massive-winter-storm-christmas-travel-weather-rcna616126",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "immigration",
+      "head": "1월 영주권 문호, 2순위 9개월 진전",
+      "desc": "1월 영주권 문호에서 한국이 속한 일반 국가의 취업 2순위가 2026년 1월 1일로 9개월 당겨졌습니다. 3순위는 2024년 8월 15일입니다. 이민국은 접수가능일 표를 씁니다.",
+      "interp": "접수가능일은 <b>2순위 2026년 8월 15일</b>, 3순위 2024년 11월 1일입니다. 다시 후퇴할 수 있으니 해당되면 1월 접수를 준비하세요.",
+      "source": "내셔널로리뷰",
+      "read": 3,
+      "url": "https://natlawreview.com/article/january-2027-visa-bulletin-eb-2-and-eb-3-dates-advance-uscis-accepts-dates-filing",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "접수가능일",
+          "explain": "영주권 신청서를 미리 낼 수 있는 우선일자 기준"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "policy",
+      "head": "미국 농업법 서명, 식비 지원 삭감 연기",
+      "desc": "트럼프 대통령이 23일 5년짜리 농업법에 서명했습니다. 식비 지원 제도 SNAP 비용을 일부 주가 나눠 내는 조치는 2년 미뤄집니다. 수입 소고기 원산지 표시도 의무가 됩니다.",
+      "interp": "지금 받는 식비 지원이 이 법으로 바로 줄지는 않습니다. 다만 <b>성인 근로 요건 강화</b>는 그대로이니 주 정부 안내문을 확인하세요.",
+      "source": "시엔비시",
+      "read": 3,
+      "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "SNAP",
+          "explain": "미국 저소득층에게 식료품비를 주는 연방 제도"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "stocks",
+      "head": "다우 5만 회복, 엔비디아 4.4% 반등",
+      "desc": "23일 다우가 0.65% 올라 2주 만에 5만 선을 되찾았습니다. 엔비디아는 4.4% 반등했습니다. 미중 무역 휴전도 7월까지 연장됐습니다. 11월 근원 PCE는 3.4%였습니다.",
+      "interp": "물가가 높아 <b>1월 추가 금리 인상</b> 전망이 남아 있습니다. 24일은 일찍 닫고 25일은 쉬니, 거래가 적은 날의 급한 주문은 피하세요.",
+      "source": "야후파이낸스",
+      "read": 3,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "PCE",
+          "explain": "미국 연준이 가장 중시하는 개인소비지출 물가"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "general",
+      "head": "콴타스 성탄 전날 국내선 50편 결항",
+      "desc": "호주 콴타스가 24일 국내선 최소 50편을 취소했습니다. 자회사 조종사 쟁의 때문이며 시드니·멜버른·브리즈번 등이 영향을 받았습니다. 회사는 25편을 더 띄우고 있습니다.",
+      "interp": "호주 국내선을 탄다면 <b>콴타스 앱과 문자</b>를 수시로 확인하세요. 국제선으로 갈아타는 일정이라면 앞 비행기로 바꿀 수 있는지 문의하세요.",
+      "source": "호주 공영방송 에이비시",
+      "read": 3,
+      "url": "https://abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "travel",
+      "head": "여행금지 11개국, 내년 7월까지 연장",
+      "desc": "외교부가 이란·우크라이나 등 11개국과 13개 지역의 여행금지를 내년 7월 31일까지 연장했습니다. 캄보디아 시아누크빌은 3단계에서 2단계로 내렸고 포이펫은 3단계 그대로입니다.",
+      "interp": "여행금지 지역에 <b>허가 없이 들어가면</b> 형사처벌이나 여권 제재를 받을 수 있습니다. 캄보디아는 도시마다 단계가 다르니 지도로 확인하세요.",
+      "source": "뉴시스",
+      "read": 3,
+      "url": "https://www.newsis.com/view/NISX20261223_0003920204",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "여행금지",
+          "explain": "외교부 여행경보 가운데 가장 높은 4단계 조치"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "visa",
+      "head": "영국 취업비자 부족직종, 28개로 축소",
+      "desc": "영국이 1월 1일부터 취업비자를 받을 수 있는 임시 부족직업군을 52개에서 28개로 줄입니다. 번역가, IT 지원, 물류 관리직 등 32개가 빠지고 건설·기술직 위주로 남습니다.",
+      "interp": "영국 취업을 준비한다면 <b>내 직종 코드</b>가 목록에 있는지 보세요. 고용주의 후원증명서가 올해 안에 발급되는지도 회사에 확인하세요.",
+      "source": "루이스실킨",
+      "read": 3,
+      "url": "https://www.lewissilkin.com/insights/2026/12/11/home-office-announces-skilled-worker-route-changes-affecting-shortage-lists-and-prison-workers",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "임시 부족직업군",
+          "explain": "인력이 모자라 비자 문턱을 낮춰 준 영국의 직종 목록"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    }
+  ],
+  "held": []
+}
