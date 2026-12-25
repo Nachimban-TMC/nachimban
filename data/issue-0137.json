@@ -1,0 +1,609 @@
+{
+  "number": 137,
+  "date": "2026-12-25",
+  "published": [
+    {
+      "region": "de",
+      "category": "general",
+      "head": "슈타인마이어, 마지막 성탄 연설",
+      "desc": "슈타인마이어 대통령이 임기 마지막 성탄 연설에서 감사가 증오와 분노를 이기는 길이라고 말했습니다. 자원봉사자와 의료진에게도 고마움을 전했습니다. 임기는 내년 3월 끝납니다.",
+      "interp": "연설은 오늘 <b>저녁 7시 8분 ZDF</b>에서 방송됩니다. 대통령실 누리집에 전문이 있어 독일어 공부 자료로 써도 좋습니다.",
+      "source": "ZDF호이테",
+      "read": 2,
+      "url": "https://www.zdfheute.de/politik/deutschland/steinmeier-weihnachten-ansprache-dankbarkeit-100.html",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "health",
+      "head": "공보험 9곳, 1월부터 보험료 인상",
+      "desc": "공보험 9곳이 1월 1일 추가보험료를 0.2~0.4%포인트 올립니다. AOK 플러스는 3.38%, AOK 헤센은 3.18%가 됩니다. 가입자 약 600만 명이 더 내게 됩니다.",
+      "interp": "내 보험사가 올렸다면 <b>1월 31일까지</b> 새 보험사에 가입을 신청해 옮길 수 있습니다. 이때 변경은 4월 1일부터 적용됩니다.",
+      "source": "크랑켄카센인포",
+      "read": 3,
+      "url": "https://www.krankenkasseninfo.de/ratgeber/nachrichten/zusatzbeitrag-2027-neun-krankenkassen-erhoehen-62871.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "추가보험료",
+          "explain": "공보험사가 기본 보험료율에 더해 따로 정하는 보험료"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "혈압약 라미프릴 복합제 일부 회수",
+      "desc": "알리우트가 혈압약 라미프릴/암로디핀 AL의 제조번호 54401을 회수합니다. 10mg/10mg 약이 5mg/5mg 상자에 담겼을 수 있습니다. 30캡슐 포장입니다.",
+      "interp": "상자와 <b>알약 포장판의 용량</b>이 같은지 비교해 보세요. 서로 다르면 그 약은 먹지 말고 약국에 가져가 상담하시면 됩니다.",
+      "source": "아포테케 아트호크",
+      "read": 2,
+      "url": "https://www.apotheke-adhoc.de/nachrichten/detail/pharmazie/aliud-ruft-ramipril-amlodipin-zurueck/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "암로디핀",
+          "explain": "혈관을 넓혀 혈압을 낮추는 약 성분"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "스파카세 카드 인증 앱, 1월 말 종료",
+      "desc": "스파카세 온라인 카드 결제 인증 앱 S-ID-Check가 1월 31일 끝납니다. 이후엔 S-pushTAN 앱에서만 결제를 승인합니다. 지역에 따라 더 일찍 끝날 수 있습니다.",
+      "interp": "S-pushTAN 앱에서 <b>카드를 한 번 등록</b>해 두세요. 전환 안내는 앱 알림으로 옵니다. 링크가 담긴 문자나 메일은 사기를 의심하세요.",
+      "source": "스파카세 미텔작센",
+      "read": 2,
+      "url": "https://mittelsachsen.sparkasseblog.de/2026/07/31/die-s-id-check-app-wird-durch-push-tan-abgeloest/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "S-pushTAN",
+          "explain": "스파카세의 이체와 결제를 승인하는 보안 앱"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "de",
+      "category": "life",
+      "head": "아마존 성탄 선물 반품, 1월 31일까지",
+      "desc": "아마존 독일에서 11월 1일부터 오늘까지 산 물건은 대부분 1월 31일까지 반품할 수 있습니다. 전자제품과 컴퓨터, 게임은 1월 15일까지로 더 짧습니다. 새것 상태여야 합니다.",
+      "interp": "매장에서 산 선물은 <b>법적 교환 권리가 없어</b> 가게 규정을 따릅니다. 영수증을 챙기고 교환 기한부터 물어보는 것이 좋습니다.",
+      "source": "이펀",
+      "read": 2,
+      "url": "https://www.ifun.de/amazon-verlaengert-rueckgabefristen-bis-januar-2027-294522/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "general",
+      "head": "한국 전역 한파특보, 서해안 폭설",
+      "desc": "기상청이 25일 밤 9시부터 전국 대부분 지역에 한파특보를 내렸습니다. 26일 아침 기온은 영하 16도까지 떨어집니다. 전라 서해안과 제주 산지는 30cm 넘는 눈이 예상됩니다.",
+      "interp": "한국에 머물거나 제주로 이동한다면 <b>항공편 운항 여부</b>를 먼저 확인하세요. 빈집은 가족에게 수도 동파 점검을 부탁하세요.",
+      "source": "파이낸셜뉴스",
+      "read": 2,
+      "url": "https://www.fnnews.com/news/202612251229110195",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "For expats",
+      "terms": [
+        {
+          "term": "한파특보",
+          "explain": "기온이 급격히 떨어질 때 기상청이 내는 주의보와 경보"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "travel",
+      "head": "한국 전자입국신고 중단, 종이로 작성",
+      "desc": "한국 전자입국신고 시스템이 점검으로 1월 6일까지 멈춥니다. 신고 대상 외국인은 기내나 공항에서 종이 신고서를 써야 합니다. 한국 국민과 국내거소 신고자는 쓰지 않습니다.",
+      "interp": "외국 국적 배우자나 자녀와 함께 간다면 <b>볼펜과 한국 체류지 주소</b>를 준비하세요. 점검 종료일은 바뀔 수 있다고 합니다.",
+      "source": "전자입국신고 누리집",
+      "read": 2,
+      "url": "https://www.e-arrivalcard.go.kr/po",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "국내거소 신고자",
+          "explain": "한국에 사는 곳을 신고한 외국 국적 동포"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "citizenship",
+      "head": "복수국적 40세로 하향 검토, 미확정",
+      "desc": "재외동포청이 복수국적 허용 연령을 65세에서 40세로 낮추는 방안을 검토한다고 밝혔습니다. 일할 나이의 동포를 부르려는 취지입니다. 실제 연령과 시행 시기는 미정입니다.",
+      "interp": "지금은 <b>만 65세 기준이 그대로</b> 적용됩니다. 확정된 것처럼 안내하는 대행 광고를 조심하고, 법 개정 여부를 확인하세요.",
+      "source": "미주중앙일보",
+      "read": 3,
+      "url": "https://www.koreadaily.com/article/20261224194644983",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "복수국적",
+          "explain": "두 나라 이상의 국적을 함께 가진 상태"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "policy",
+      "head": "입양동포 지원 안내서, 3개 언어로",
+      "desc": "재외동포청이 24일 입양동포 안내서를 한국어·영어·프랑스어로 냈습니다. 가족 찾기, 입양기록 열람, 국적회복 등 7개 기관의 25개 서비스와 신청 방법을 한 권에 담았습니다.",
+      "interp": "<b>재외동포청 누리집</b>에서 무료로 내려받을 수 있습니다. 주변에 뿌리를 찾는 입양동포가 있다면 영어판을 알려 주시면 좋습니다.",
+      "source": "재외동포신문",
+      "read": 2,
+      "url": "https://www.dongponews.net/news/articleView.html?idxno=62506",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "국적회복",
+          "explain": "한국 국적을 잃은 사람이 허가를 받아 다시 얻는 절차"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "kr",
+      "category": "stocks",
+      "head": "한국 증시 30일 폐장, 배당은 28일",
+      "desc": "올해 한국 증시는 30일 끝나고 31일은 쉽니다. 12월 말 기준 배당을 받으려면 28일까지 사야 하고 29일은 배당락일입니다. 새해 첫 장은 1월 4일 오전 10시입니다.",
+      "interp": "회사마다 배당 기준일이 달라 <b>공시를 먼저 확인</b>하세요. 해외에서는 시차 때문에 28일 장 마감 시각도 미리 계산해 두세요.",
+      "source": "파이낸셜뉴스",
+      "read": 2,
+      "url": "https://www.fnnews.com/news/202612200601224127",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "배당락일",
+          "explain": "주식을 사도 이번 배당을 받을 수 없게 되는 첫날"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "general",
+      "head": "우크라이나 성탄 휴전, 오늘 밤 끝나",
+      "desc": "미국이 중재한 러시아와 우크라이나의 성탄 휴전이 25일 밤 끝납니다. 양측은 서로 휴전을 어겼다고 주장합니다. 유럽 정상들은 1월 8일까지 이어가자고 했지만 합의는 없습니다.",
+      "interp": "우크라이나는 전역이 <b>여행금지</b> 지역입니다. 폴란드 동부 등 국경 가까이 갈 계획이라면 공항 운영과 현지 공지를 확인하세요.",
+      "source": "알자지라",
+      "read": 3,
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "travel",
+      "head": "이지젯 포르투갈 파업, 118편만 보장",
+      "desc": "포르투갈 정부가 30일~1월 3일 이지젯 승무원 파업 때 띄울 최소 118편을 정했습니다. 리스본·포르투 예정편은 293편입니다. 독일 노선은 보장 목록에 없다고 합니다.",
+      "interp": "새해 여행이라면 <b>이지젯 앱에서 내 편명</b>을 확인하세요. 결항되면 환불이나 대체편을 고를 수 있으니 영수증도 모아 두세요.",
+      "source": "디프어라이벌",
+      "read": 3,
+      "url": "https://deeparrival.com/news/portugal-minimum-services-new-year-airline-strike-december-2026/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "eu",
+      "category": "stocks",
+      "head": "유럽 주식, 올해 미국보다 더 올라",
+      "desc": "유럽 지수 스톡스600이 24일 658.29로 5주 만에 최고였습니다. 올해 11.2% 올라 미국 S&P500의 7.8%를 앞섭니다. 미중 무역 휴전 연장이 도왔습니다.",
+      "interp": "두 수치는 <b>각 나라 통화 기준</b>이라 환율에 따라 내 수익은 다릅니다. 연말에는 거래가 적어 가격이 크게 움직일 수 있습니다.",
+      "source": "악티엔뉴스",
+      "read": 2,
+      "url": "https://www.aktien.news/europaische-aktien-klettern-im-verkurzten-weihnachtshandel-auf-funf-wochen-hoch",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "스톡스600",
+          "explain": "유럽 17개국 안팎의 상장사 600곳을 묶은 주가지수"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "general",
+      "head": "뉴욕 역대 가장 많은 성탄 전날 비",
+      "desc": "성탄 폭풍으로 24일 뉴욕 센트럴파크에 역대 성탄 전날 중 가장 많은 비가 왔습니다. 미국 전역에서 670편 넘게 결항하고 20만 가구가 정전됐습니다. 사망자는 2명입니다.",
+      "interp": "일부 강의 <b>홍수 경보는 토요일까지</b> 이어집니다. 물에 잠긴 도로는 차로 지나지 말고, 공항에 가기 전 운항 여부를 확인하세요.",
+      "source": "웨더채널",
+      "read": 3,
+      "url": "https://weather.com/2026/12/24/storms/winter/liveblogs/winter-storm-updates-flooding-arabella",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "immigration",
+      "head": "투자이민 최소 투자금, 1월부터 올라",
+      "desc": "투자이민(EB-5) 최소 투자금이 1월 1일 접수분부터 105만에서 125만 달러로 오릅니다. 고용촉진지역은 80만에서 93만7500달러가 됩니다. 물가를 반영한 조정입니다.",
+      "interp": "<b>12월 31일까지 접수</b>된 청원은 기존 금액이 적용됩니다. 며칠 남지 않은 만큼 서류 도착 기준을 이민 변호사에게 확인하세요.",
+      "source": "IMI 데일리",
+      "read": 3,
+      "url": "https://www.imidaily.com/program-updates/eb-5-minimum-investment-2027/",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "고용촉진지역",
+          "explain": "실업률이 높거나 외진 곳이라 투자 기준을 낮춰 주는 지역"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "pension",
+      "head": "미국 사회보장연금, 1월부터 3.6%↑",
+      "desc": "미국 사회보장연금이 1월 지급분부터 3.6% 오릅니다. 은퇴자 평균 수령액은 월 2,095달러에서 2,170달러로 약 75달러 늘어납니다. 2023년 이후 가장 큰 인상 폭입니다.",
+      "interp": "메디케어 보험료를 연금에서 떼는 분은 <b>실제 입금액</b>이 덜 늘어납니다. 사회보장국 온라인 계정에서 내 금액을 확인하세요.",
+      "source": "CNBC",
+      "read": 2,
+      "url": "https://www.cnbc.com/2026/10/14/social-security-cola-2027.html",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "사회보장연금",
+          "explain": "미국에서 일하며 세금을 낸 사람이 받는 공적 연금"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "us",
+      "category": "stocks",
+      "head": "트럼프, AI칩 수출 제한법 서명 뜻",
+      "desc": "트럼프 대통령이 24일 AI칩의 중국 수출 제한법에 거부권을 쓰지 않고 서명하겠다고 밝혔습니다. 무역 전쟁 우려도 말했습니다. 이날 다우지수는 0.86% 오른 50,539였습니다.",
+      "interp": "중국은 <b>맞대응을 예고</b>했습니다. 반도체 주식이나 관련 ETF가 있다면 실제 서명일과 중국의 발표를 함께 살펴보세요.",
+      "source": "UPI",
+      "read": 3,
+      "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "거부권",
+          "explain": "의회가 통과시킨 법안을 대통령이 되돌려 보내는 권한"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "general",
+      "head": "파키스탄 장례식 테러, 27명 숨져",
+      "desc": "24일 파키스탄 북서부 카이버파크툰크와주의 장례식장에서 자살폭탄 테러가 났습니다. 최소 27명이 숨지고 수십 명이 다쳤습니다. 배후를 밝힌 단체는 아직 없습니다.",
+      "interp": "외교부 안내로는 이슬라마바드 등 일부를 뺀 대부분이 <b>출국권고 이상</b>입니다. 현지 교민은 사람이 많이 모이는 곳을 피하세요.",
+      "source": "유로뉴스",
+      "read": 2,
+      "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
+      "source_urls": [],
+      "hot": true,
+      "hotflag": "Must read",
+      "terms": [
+        {
+          "term": "카이버파크툰크와주",
+          "explain": "아프가니스탄과 맞닿은 파키스탄 북서부의 주"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    },
+    {
+      "region": "wo",
+      "category": "visa",
+      "head": "호주 워홀 연장, 근무 120일로 늘어",
+      "desc": "호주가 3월 1일부터 워킹홀리데이 2년차 비자의 지정 근무를 88일에서 120일로 늘립니다. 3년차는 179일 그대로입니다. 둘 다 먼저 등록하고 초청받아야 합니다.",
+      "interp": "지금 기준으로 내려면 <b>2월 28일까지 88일</b>을 채워야 합니다. 급여명세서 등 근무 증빙을 모으고 이민부 안내를 확인하세요.",
+      "source": "호주 내무부",
+      "read": 3,
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
+      "source_urls": [],
+      "hot": false,
+      "hotflag": null,
+      "terms": [
+        {
+          "term": "지정 근무",
+          "explain": "농장 등 호주 정부가 정한 지역과 업종에서 하는 일"
+        }
+      ],
+      "verdict": "PASS",
+      "check_a": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_b": {
+        "verdict": "PASS",
+        "confidence": 0.95,
+        "sources_count": 2,
+        "issues": []
+      },
+      "check_notes": []
+    }
+  ],
+  "held": []
+}
